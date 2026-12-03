@@ -982,22 +982,16 @@ export function EasyStepByStepSetupGuide() {
 
             {/* HP PARTNER LOCATOR BANNER */}
             <div className="mb-12 sm:mb-16">
-              <a
-                href="https://locator.hp.com/us/en/?ml___task=search_zip&ml___id=577399&ml___ml_skip_interstitial=1&ml___url_share_action=1&ml___lang=en-US%20(1)&ml___redirect_commercial_destination_Itemid=1"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="block overflow-hidden rounded-2xl border border-slate-200/90 shadow-xs hover:shadow-md transition-shadow group cursor-pointer"
-                aria-label="Official HP Partner - View Nova Ink LLC on the HP Partner Locator (opens in a new tab)"
-              >
+              <div className="block overflow-hidden rounded-2xl border border-slate-200/90 shadow-xs">
                 <img
                   src="/images/hp-partner-banner.png"
                   alt="Official HP Partner - View Nova Ink LLC on the official HP Partner Locator"
-                  className="w-full h-auto object-cover select-none group-hover:scale-[1.005] transition-transform duration-300"
+                  className="w-full h-auto object-cover select-none"
                   loading="lazy"
                   width={1200}
                   height={350}
                 />
-              </a>
+              </div>
             </div>
 
             {/* =========================================================================
