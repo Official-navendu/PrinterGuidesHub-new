@@ -1,5 +1,6 @@
 import React, { useEffect } from 'react'
 import { Link } from 'react-router-dom'
+import { webp } from '../utils/image'
 
 // Step between /easy-step-by-step-setup-guide and /find-printer. Every brand leads to the same printer finder.
 const BRANDS = [
@@ -31,7 +32,7 @@ export function FindBrand() {
               >
                 <div className="aspect-[4/3] w-full flex items-center justify-center bg-white">
                   <img
-                    src={brand.logo}
+                    src={webp(brand.logo)}
                     alt={`${brand.name} logo`}
                     className="max-h-full max-w-full w-full h-full object-contain"
                     loading="eager"

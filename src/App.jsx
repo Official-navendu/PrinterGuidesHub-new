@@ -1,34 +1,39 @@
-import React from 'react'
+import React, { lazy, Suspense } from 'react'
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
 import { CartProvider } from './context/CartContext'
 import { ScrollToTop } from './components/common/ScrollToTop'
 import { RouteFavicon } from './components/common/RouteFavicon'
-import { Home } from './pages/Home'
-import { Shop } from './pages/Shop'
-import { CategoriesPage } from './pages/CategoriesPage'
-import { CategoryDetail } from './pages/CategoryDetail'
-import { Solutions } from './pages/Solutions'
-import { AboutUs } from './pages/AboutUs'
-import { SupportPage } from './pages/SupportPage'
-import { ContactUs } from './pages/ContactUs'
-import { SearchResults } from './pages/SearchResults'
-import { ProductDetails } from './pages/ProductDetails'
-import { Login } from './pages/Login'
-import { Register } from './pages/Register'
-import { Checkout } from './pages/Checkout'
-import { OrderSuccess } from './pages/OrderSuccess'
-import { MyOrders } from './pages/MyOrders'
-import { PrivacyPolicy } from './pages/PrivacyPolicy'
-import { TermsConditions } from './pages/TermsConditions'
-import { ReturnPolicy } from './pages/ReturnPolicy'
-import { BuyersGuide } from './pages/BuyersGuide'
-import { Blog } from './pages/Blog'
-import { BlogDetail } from './pages/BlogDetail'
-import { EasyStepByStepSetupGuide } from './pages/EasyStepByStepSetupGuide'
-import { FindBrand } from './pages/FindBrand'
-import { FindPrinter } from './pages/FindPrinter'
-import { SetUpYourPrinter } from './pages/SetUpYourPrinter'
-import { PrinterSetupError } from './pages/PrinterSetupError'
+
+// Route-level code splitting: each page is downloaded only when it is visited.
+const Home = lazy(() => import('./pages/Home').then((m) => ({ default: m.Home })))
+const Shop = lazy(() => import('./pages/Shop').then((m) => ({ default: m.Shop })))
+const CategoriesPage = lazy(() => import('./pages/CategoriesPage').then((m) => ({ default: m.CategoriesPage })))
+const CategoryDetail = lazy(() => import('./pages/CategoryDetail').then((m) => ({ default: m.CategoryDetail })))
+const Solutions = lazy(() => import('./pages/Solutions').then((m) => ({ default: m.Solutions })))
+const AboutUs = lazy(() => import('./pages/AboutUs').then((m) => ({ default: m.AboutUs })))
+const SupportPage = lazy(() => import('./pages/SupportPage').then((m) => ({ default: m.SupportPage })))
+const ContactUs = lazy(() => import('./pages/ContactUs').then((m) => ({ default: m.ContactUs })))
+const SearchResults = lazy(() => import('./pages/SearchResults').then((m) => ({ default: m.SearchResults })))
+const ProductDetails = lazy(() => import('./pages/ProductDetails').then((m) => ({ default: m.ProductDetails })))
+const Login = lazy(() => import('./pages/Login').then((m) => ({ default: m.Login })))
+const Register = lazy(() => import('./pages/Register').then((m) => ({ default: m.Register })))
+const Checkout = lazy(() => import('./pages/Checkout').then((m) => ({ default: m.Checkout })))
+const OrderSuccess = lazy(() => import('./pages/OrderSuccess').then((m) => ({ default: m.OrderSuccess })))
+const MyOrders = lazy(() => import('./pages/MyOrders').then((m) => ({ default: m.MyOrders })))
+const PrivacyPolicy = lazy(() => import('./pages/PrivacyPolicy').then((m) => ({ default: m.PrivacyPolicy })))
+const TermsConditions = lazy(() => import('./pages/TermsConditions').then((m) => ({ default: m.TermsConditions })))
+const ReturnPolicy = lazy(() => import('./pages/ReturnPolicy').then((m) => ({ default: m.ReturnPolicy })))
+const BuyersGuide = lazy(() => import('./pages/BuyersGuide').then((m) => ({ default: m.BuyersGuide })))
+const Blog = lazy(() => import('./pages/Blog').then((m) => ({ default: m.Blog })))
+const BlogDetail = lazy(() => import('./pages/BlogDetail').then((m) => ({ default: m.BlogDetail })))
+const EasyStepByStepSetupGuide = lazy(() => import('./pages/EasyStepByStepSetupGuide').then((m) => ({ default: m.EasyStepByStepSetupGuide })))
+const FindBrand = lazy(() => import('./pages/FindBrand').then((m) => ({ default: m.FindBrand })))
+const FindPrinter = lazy(() => import('./pages/FindPrinter').then((m) => ({ default: m.FindPrinter })))
+const SetUpYourPrinter = lazy(() => import('./pages/SetUpYourPrinter').then((m) => ({ default: m.SetUpYourPrinter })))
+const PrinterSetupError = lazy(() => import('./pages/PrinterSetupError').then((m) => ({ default: m.PrinterSetupError })))
+
+// Keeps the viewport filled while a page chunk loads (no flash, no layout shift).
+const PageFallback = <div className="min-h-screen" aria-busy="true" />
 
 export default function App() {
   return (
@@ -36,6 +41,7 @@ export default function App() {
       <Router>
         <ScrollToTop />
         <RouteFavicon />
+        <Suspense fallback={PageFallback}>
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/shop" element={<Shop />} />
@@ -71,6 +77,7 @@ export default function App() {
           {/* Fallback route */}
           <Route path="*" element={<Home />} />
         </Routes>
+        </Suspense>
       </Router>
     </CartProvider>
   )

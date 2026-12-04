@@ -8,6 +8,7 @@ import { productsData } from '../data/products'
 import { useCart } from '../context/CartContext'
 import { Star, Truck, ShieldCheck, RotateCcw, Plus, Minus, ArrowLeft, ShoppingCart, Check, Package, FileText, Wrench, CreditCard } from 'lucide-react'
 import { Button } from '../components/ui/Button'
+import { productImage } from '../utils/image'
 
 export function ProductDetails() {
   const { slug } = useParams()
@@ -158,8 +159,9 @@ export function ProductDetails() {
                   )}
 
                   <img
-                    src={galleryImages[selectedImageIndex] || product.image}
+                    src={productImage(galleryImages[selectedImageIndex] || product.image)}
                     alt={product.name}
+                    fetchPriority="high"
                     className={`max-h-full max-w-full object-contain transition-opacity duration-200 ${
                       isFading ? 'opacity-0' : 'opacity-100'
                     }`}
@@ -180,8 +182,10 @@ export function ProductDetails() {
                         }`}
                       >
                         <img
-                          src={img}
+                          src={productImage(img, 'thumb')}
                           alt={`${product.name} view ${idx + 1}`}
+                          loading="lazy"
+                          decoding="async"
                           className="w-full h-full object-contain p-1.5"
                         />
                       </button>

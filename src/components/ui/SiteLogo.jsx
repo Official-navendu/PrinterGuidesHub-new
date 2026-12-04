@@ -1,16 +1,18 @@
 import React from 'react'
 import { cn } from '../../utils/cn'
+import { webp } from '../../utils/image'
 
 export const SITE_LOGO_SRC = '/images/logo-main.png'
 
 /**
  * Official Printer Guides Hub logo (public/images/logo-main.png, 1126x836).
  * Height-constrained with automatic width so the original aspect ratio is preserved.
+ * Served as a 400px-wide WebP (sharp up to 3x at the largest 80px display height).
  */
 export function SiteLogo({ className = '', alt = 'Printer Guides Hub', loading = 'eager' }) {
   return (
     <img
-      src={SITE_LOGO_SRC}
+      src={webp(SITE_LOGO_SRC)}
       alt={alt}
       width={1126}
       height={836}

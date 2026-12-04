@@ -4,6 +4,7 @@ import { Navbar } from '../components/layout/Navbar'
 import { SiteFooter as Footer } from '../components/layout/SiteFooter'
 import { Newsletter } from '../components/sections/Newsletter'
 import { CheckCircle2, PackageCheck, ShoppingBag, Truck, ArrowRight, ShieldCheck } from 'lucide-react'
+import { productImage } from '../utils/image'
 
 export function OrderSuccess() {
   const [searchParams] = useSearchParams()
@@ -89,7 +90,7 @@ export function OrderSuccess() {
                 <div className="space-y-3">
                   {order.items?.map((item) => (
                     <div key={item.id} className="flex items-center justify-between gap-3 bg-white p-3 rounded-xl border border-brand-200/70">
-                      <img src={item.image} alt={item.name} className="w-12 h-12 object-contain bg-brand-50 rounded-lg p-1 border border-brand-100 shrink-0" />
+                      <img src={productImage(item.image, 'thumb')} alt={item.name} decoding="async" className="w-12 h-12 object-contain bg-brand-50 rounded-lg p-1 border border-brand-100 shrink-0" />
                       <div className="flex-1 min-w-0">
                         <h4 className="text-xs font-bold text-[#111827] truncate">{item.name}</h4>
                         <p className="text-[11px] text-ink-500 font-medium">Quantity: {item.quantity} × ${item.price.toFixed(2)}</p>

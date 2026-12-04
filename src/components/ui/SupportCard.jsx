@@ -1,6 +1,7 @@
 import React from 'react'
 import { ShieldCheck, Award, Building2, Clock, ArrowRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
+import { webp } from '../../utils/image'
 
 export function SupportCard() {
   const featurePoints = [
@@ -70,7 +71,11 @@ export function SupportCard() {
         {/* Support Printer Image Presentation */}
         <div className="w-full p-3 bg-brand-50 rounded-2xl border border-brand-200/80 mb-6 flex items-center justify-center">
           <img
-            src="/images/cta_printer.webp"
+            src={webp('/images/cta_printer.webp', '800')}
+            width={1200}
+            height={896}
+            loading="lazy"
+            decoding="async"
             alt="HP Printing Consultation"
             className="w-full h-32 object-contain rounded-xl drop-shadow-sm group-hover:scale-105 transition-transform duration-300"
           />

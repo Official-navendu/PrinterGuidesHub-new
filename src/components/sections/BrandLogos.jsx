@@ -1,5 +1,6 @@
 import React from 'react'
 import { brandsData } from '../../data/brands'
+import { webp } from '../../utils/image'
 
 export function BrandLogos() {
   return (
@@ -16,7 +17,8 @@ export function BrandLogos() {
               className="w-full flex items-center justify-center p-2"
             >
               <img
-                src={brand.logo}
+                src={webp(brand.logo)}
+                decoding="async"
                 alt={brand.name}
                 className="h-9 sm:h-11 w-auto max-w-[140px] object-contain"
                 loading="lazy"

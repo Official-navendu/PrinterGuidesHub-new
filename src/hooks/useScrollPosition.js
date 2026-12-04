@@ -1,18 +1,20 @@
 import { useState, useEffect } from 'react'
 
-export function useScrollPosition() {
-  const [scrollPosition, setScrollPosition] = useState(0)
+/**
+ * Returns true once the page is scrolled past `threshold` px. Unlike useScrollPosition, it only
+ * re-renders when that boolean flips, not on every scroll event.
+ */
+export function useIsScrolled(threshold = 0) {
+  const [isScrolled, setIsScrolled] = useState(false)
 
   useEffect(() => {
-    const updatePosition = () => {
-      setScrollPosition(window.pageYOffset)
-    }
+    const update = () => setIsScrolled(window.pageYOffset > threshold)
 
-    window.addEventListener('scroll', updatePosition, { passive: true })
-    updatePosition()
+    window.addEventListener('scroll', update, { passive: true })
+    update()
 
-    return () => window.removeEventListener('scroll', updatePosition)
-  }, [])
+    return () => window.removeEventListener('scroll', update)
+  }, [threshold])
 
-  return scrollPosition
+  return isScrolled
 }

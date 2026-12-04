@@ -5,6 +5,7 @@ import { SiteFooter as Footer } from '../components/layout/SiteFooter'
 import { categoriesData } from '../data/categories'
 import { Link } from 'react-router-dom'
 import { ArrowRight, Tag, Truck, Headphones, ShieldCheck } from 'lucide-react'
+import { bannerProps, webp } from '../utils/image'
 
 export function CategoriesPage() {
   const featurePoints = [
@@ -23,7 +24,9 @@ export function CategoriesPage() {
         <div className="w-full bg-[#F9F9FA] m-0 p-0">
           <div className="max-w-[1280px] lg:max-w-[1400px] xl:max-w-[1536px] mx-auto">
             <img
-              src="/images/categories.png"
+              {...bannerProps('/images/categories.png')}
+              fetchPriority="high"
+              decoding="async"
               alt="Categories - PRINTER GUIDES HUB"
               className="w-full h-auto block rounded-none select-none object-contain"
               style={{ imageRendering: '-webkit-optimize-contrast' }}
@@ -119,7 +122,9 @@ export function CategoriesPage() {
             <div className="lg:col-span-5 flex justify-center">
               <div className="relative w-full max-w-md bg-white border border-brand-200/80 rounded-2xl p-6 shadow-md flex items-center justify-center">
                 <img
-                  src="/images/cta_printer.webp"
+                  src={webp('/images/cta_printer.webp', '800')}
+                  loading="lazy"
+                  decoding="async"
                   alt="Printer Consultation"
                   className="max-h-72 object-contain drop-shadow-md rounded-xl"
                 />

@@ -5,6 +5,7 @@ import { SiteFooter as Footer } from '../components/layout/SiteFooter'
 import { Newsletter } from '../components/sections/Newsletter'
 import { PackageCheck, Truck, ShoppingBag, ChevronRight, X } from 'lucide-react'
 import { getUserOrders } from '../services/apiService'
+import { productImage } from '../utils/image'
 
 export function MyOrders() {
   const [orders, setOrders] = useState([])
@@ -102,7 +103,7 @@ export function MyOrders() {
                   <div className="py-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
                     {ord.items.map((item, idx) => (
                       <div key={item.id || idx} className="flex items-center gap-3 p-2.5 bg-brand-50 rounded-2xl border border-brand-100">
-                        {item.image && <img src={item.image} alt={item.name} className="w-12 h-12 object-contain bg-white rounded-xl p-1 border border-brand-200 shrink-0" />}
+                        {item.image && <img src={productImage(item.image, 'thumb')} alt={item.name} loading="lazy" decoding="async" className="w-12 h-12 object-contain bg-white rounded-xl p-1 border border-brand-200 shrink-0" />}
                         <div className="min-w-0 flex-1">
                           <h4 className="text-xs font-bold text-[#111827] truncate">{item.name}</h4>
                           <p className="text-[11px] text-ink-500 font-medium">Qty: {item.quantity} × ${formatMoney(item.price)}</p>
@@ -169,7 +170,7 @@ export function MyOrders() {
                 {selectedOrder.items && selectedOrder.items.length > 0 ? (
                   selectedOrder.items.map((item, idx) => (
                     <div key={item.id || idx} className="flex items-center justify-between gap-3 p-3 bg-brand-50 rounded-2xl border border-brand-100">
-                      {item.image && <img src={item.image} alt={item.name} className="w-12 h-12 object-contain bg-white rounded-xl p-1 border border-brand-200 shrink-0" />}
+                      {item.image && <img src={productImage(item.image, 'thumb')} alt={item.name} loading="lazy" decoding="async" className="w-12 h-12 object-contain bg-white rounded-xl p-1 border border-brand-200 shrink-0" />}
                       <div className="flex-1 min-w-0">
                         <h5 className="text-xs font-bold text-[#111827] truncate">{item.name}</h5>
                         <p className="text-[11px] text-ink-500">Qty: {item.quantity} × ${formatMoney(item.price)}</p>

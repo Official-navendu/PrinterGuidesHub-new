@@ -6,3 +6,24 @@ RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule . /index.html [L]
 </IfModule>
+
+# ---- Compression ----
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/plain application/javascript application/json image/svg+xml application/manifest+json
+</IfModule>
+
+# ---- Caching ----
+<IfModule mod_headers.c>
+  # Hashed build output (/static/*) never changes: cache for a year.
+  <If "%{REQUEST_URI} =~ m#^/static/#">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </If>
+  # Un-hashed public images: one day, then revalidate in the background.
+  <ElseIf "%{REQUEST_URI} =~ m#^/(images|assets|legacy)/#">
+    Header set Cache-Control "public, max-age=86400, stale-while-revalidate=604800"
+  </ElseIf>
+  # HTML (including SPA routes served by index.html) is always revalidated.
+  <ElseIf "%{REQUEST_URI} !~ m#\.[a-zA-Z0-9]+$# || %{REQUEST_URI} =~ m#\.html$#">
+    Header set Cache-Control "public, max-age=0, must-revalidate"
+  </ElseIf>
+</IfModule>

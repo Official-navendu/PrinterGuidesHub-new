@@ -6,6 +6,7 @@ import { Newsletter } from '../components/sections/Newsletter'
 import { Link, useNavigate } from 'react-router-dom'
 import { ShieldCheck, Truck, ArrowRight, AlertCircle, ShoppingBag } from 'lucide-react'
 import { placeOrder } from '../services/apiService'
+import { productImage } from '../utils/image'
 
 export function Checkout() {
   const { cartItems, subtotal, clearCart } = useCart()
@@ -365,7 +366,7 @@ export function Checkout() {
               <div className="max-h-64 overflow-y-auto space-y-3 pr-1">
                 {cartItems.map((item) => (
                   <div key={item.id} className="flex items-center justify-between gap-3 p-2 bg-brand-50 rounded-xl border border-brand-100">
-                    <img src={item.image} alt={item.name} className="w-12 h-12 object-contain bg-white rounded-lg p-1 border border-brand-200 shrink-0" />
+                    <img src={productImage(item.image, 'thumb')} alt={item.name} decoding="async" className="w-12 h-12 object-contain bg-white rounded-lg p-1 border border-brand-200 shrink-0" />
                     <div className="flex-1 min-w-0">
                       <h4 className="text-xs font-bold text-[#111827] truncate">{item.name}</h4>
                       <p className="text-[11px] text-ink-500 font-medium">Qty: {item.quantity} × ${item.price.toFixed(2)}</p>

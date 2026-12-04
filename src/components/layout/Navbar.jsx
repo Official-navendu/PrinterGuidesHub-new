@@ -1,20 +1,21 @@
-import React, { useState } from 'react'
+import React, { useState, lazy, Suspense } from 'react'
 import { Link, NavLink } from 'react-router-dom'
 import { Search, User, Printer, Menu, X } from 'lucide-react'
-import { useScrollPosition } from '../../hooks/useScrollPosition'
+import { useIsScrolled } from '../../hooks/useScrollPosition'
 import { useCart } from '../../context/CartContext'
 import { Button } from '../ui/Button'
 import { CartDrawer } from '../cart/CartDrawer'
-import { SearchModal } from '../search/SearchModal'
 import { AccountDropdown } from '../account/AccountDropdown'
 import { cn } from '../../utils/cn'
 import { SiteLogo } from '../ui/SiteLogo'
 
+// Loaded on demand: it pulls in the full product catalogue for searching.
+const SearchModal = lazy(() => import('../search/SearchModal').then((m) => ({ default: m.SearchModal })))
+
 export function Navbar() {
-  const scrollPosition = useScrollPosition()
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
-  const isScrolled = scrollPosition > 15
-  const { totalItems, setIsCartOpen, setIsSearchOpen, setIsAccountOpen } = useCart()
+  const isScrolled = useIsScrolled(15)
+  const { totalItems, setIsCartOpen, isSearchOpen, setIsSearchOpen, setIsAccountOpen } = useCart()
 
   const navLinks = [
     { name: 'Shop', href: '/shop' },
@@ -166,7 +167,12 @@ export function Navbar() {
 
       {/* Global Drawers & Modals */}
       <CartDrawer />
-      <SearchModal />
+      {/* Search (and its product index) loads only when the user opens it */}
+      {isSearchOpen && (
+        <Suspense fallback={null}>
+          <SearchModal />
+        </Suspense>
+      )}
     </>
   )
 }

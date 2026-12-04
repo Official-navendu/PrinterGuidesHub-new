@@ -3,6 +3,7 @@ import { useCart } from '../../context/CartContext'
 import { X, Trash2, Plus, Minus, ShoppingBag, ArrowRight } from 'lucide-react'
 import { Button } from '../ui/Button'
 import { Link } from 'react-router-dom'
+import { productImage } from '../../utils/image'
 
 export function CartDrawer() {
   const { isCartOpen, setIsCartOpen, cartItems, removeFromCart, updateQuantity, subtotal, clearCart } = useCart()
@@ -57,8 +58,9 @@ export function CartDrawer() {
                   className="flex gap-4 p-3 bg-brand-50/80 rounded-xl border border-brand-200/80 items-center justify-between"
                 >
                   <img
-                    src={item.image}
+                    src={productImage(item.image, 'thumb')}
                     alt={item.name}
+                    decoding="async"
                     className="w-16 h-16 object-contain bg-white rounded-lg p-1.5 border border-brand-200/60 shrink-0"
                   />
                   <div className="flex-1 min-w-0">

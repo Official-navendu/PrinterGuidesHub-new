@@ -3,6 +3,7 @@ import { useCart } from '../../context/CartContext'
 import { productsData } from '../../data/products'
 import { Search, X, ArrowRight, CornerDownLeft } from 'lucide-react'
 import { useNavigate } from 'react-router-dom'
+import { productImage } from '../../utils/image'
 
 export function SearchModal() {
   const { isSearchOpen, setIsSearchOpen } = useCart()
@@ -112,8 +113,10 @@ export function SearchModal() {
                   >
                     <div className="flex items-center gap-3">
                       <img
-                        src={product.image}
+                        src={productImage(product.image, 'thumb')}
                         alt={product.name}
+                        loading="lazy"
+                        decoding="async"
                         className="w-12 h-12 object-contain bg-brand-50 rounded-lg p-1 border border-brand-200/60"
                       />
                       <div>

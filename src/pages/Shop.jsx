@@ -6,6 +6,7 @@ import { ProductCard } from '../components/ui/ProductCard'
 import { Pagination } from '../components/ui/Pagination'
 import { productsData } from '../data/products'
 import { Search, Filter } from 'lucide-react'
+import { bannerProps } from '../utils/image'
 
 export function Shop() {
   const [searchQuery, setSearchQuery] = useState('')
@@ -65,7 +66,9 @@ export function Shop() {
         <div className="w-full bg-[#F9F9FA] m-0 p-0">
           <div className="max-w-[1280px] lg:max-w-[1400px] xl:max-w-[1536px] mx-auto">
             <img
-              src="/images/shop-top-banner.png"
+              {...bannerProps('/images/shop-top-banner.png')}
+              fetchPriority="high"
+              decoding="async"
               alt="Printing with Purpose - HP"
               className="w-full h-auto block rounded-none select-none object-contain"
               style={{ imageRendering: '-webkit-optimize-contrast' }}

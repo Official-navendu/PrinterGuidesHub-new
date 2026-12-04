@@ -1,0 +1,25 @@
+# Netlify-style cache headers (Vercel uses vercel.json, Apache uses .htaccess).
+# Hashed build output: safe to cache forever.
+/static/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Un-hashed public images: cache for a day, then revalidate in the background.
+/images/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+/assets/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+/legacy/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+# HTML must always be revalidated so new deploys are picked up immediately.
+/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/easy-step-by-step-setup-guide
+  X-Robots-Tag: noindex, nofollow
+/find-printer
+  X-Robots-Tag: noindex, nofollow
+/set-up-your-printer
+  X-Robots-Tag: noindex, nofollow
+/printer-setup-error
+  X-Robots-Tag: noindex, nofollow

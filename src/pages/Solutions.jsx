@@ -7,6 +7,7 @@ import {
   Home, Building2, Droplets, HelpCircle, 
   Gauge, DollarSign, Wifi, AlertCircle, Sparkles, Star, ArrowRight 
 } from 'lucide-react'
+import { bannerProps } from '../utils/image'
 
 export function Solutions() {
   const solutionCards = [
@@ -95,7 +96,9 @@ export function Solutions() {
         <div className="w-full bg-[#F9F9FA] m-0 p-0">
           <div className="max-w-[1280px] lg:max-w-[1400px] xl:max-w-[1536px] mx-auto">
             <img
-              src="/images/solutions.png"
+              {...bannerProps('/images/solutions.png')}
+              fetchPriority="high"
+              decoding="async"
               alt="Printing Solutions - PRINTER GUIDES HUB"
               className="w-full h-auto block rounded-none select-none object-contain"
               style={{ imageRendering: '-webkit-optimize-contrast' }}

@@ -5,6 +5,7 @@ import { SiteFooter as Footer } from '../components/layout/SiteFooter'
 import { Newsletter } from '../components/sections/Newsletter'
 import { blogsData } from '../data/blogs'
 import { BookOpen, Calendar, Clock, ArrowRight } from 'lucide-react'
+import { webp } from '../utils/image'
 
 export function Blog() {
   useEffect(() => {
@@ -63,7 +64,11 @@ export function Blog() {
                 {/* Featured Image */}
                 <Link to={`/blog/${post.slug}`} className="relative aspect-video overflow-hidden block">
                   <img
-                    src={post.image}
+                    src={webp(post.image)}
+                    width={1376}
+                    height={768}
+                    loading="lazy"
+                    decoding="async"
                     alt={post.title}
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                   />

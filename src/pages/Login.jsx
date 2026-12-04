@@ -7,6 +7,7 @@ import { SiteLogo } from '../components/ui/SiteLogo'
 import { Newsletter } from '../components/sections/Newsletter'
 import { Mail, Lock, LogIn, CheckCircle2, AlertCircle } from 'lucide-react'
 import { loginUser } from '../services/apiService'
+import { webp } from '../utils/image'
 
 export function Login() {
   const [email, setEmail] = useState('')
@@ -74,7 +75,10 @@ export function Login() {
               <div className="md:col-span-6 lg:col-span-5 p-3 md:p-4 flex items-center justify-center">
                 <div className="w-full h-full min-h-[320px] md:min-h-[480px] relative overflow-hidden rounded-[20px]">
                   <img
-                    src="/images/auth_hero.jpg"
+                    src={webp('/images/auth_hero.jpg')}
+                    width={683}
+                    height={1024}
+                    decoding="async"
                     alt="PRINTER GUIDES HUB Customer Support & Office Printing"
                     className="w-full h-full object-cover rounded-[20px]"
                   />

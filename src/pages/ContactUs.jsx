@@ -4,6 +4,7 @@ import { Newsletter } from '../components/sections/Newsletter'
 import { SiteFooter as Footer } from '../components/layout/SiteFooter'
 import { Mail, Phone, MapPin, Clock, Send, Printer, PackageCheck, RotateCcw, Building2 } from 'lucide-react'
 import { Button } from '../components/ui/Button'
+import { bannerProps } from '../utils/image'
 
 export function ContactUs() {
   const [formData, setFormData] = useState({ name: '', email: '', subject: '', message: '' })
@@ -48,7 +49,9 @@ export function ContactUs() {
         <div className="w-full bg-[#F9F9FA] m-0 p-0">
           <div className="max-w-[1280px] lg:max-w-[1400px] xl:max-w-[1536px] mx-auto">
             <img
-              src="/images/contact.png"
+              {...bannerProps('/images/contact.png')}
+              fetchPriority="high"
+              decoding="async"
               alt="Contact PRINTER GUIDES HUB"
               className="w-full h-auto block rounded-none select-none object-contain"
               style={{ imageRendering: '-webkit-optimize-contrast' }}

@@ -4,6 +4,7 @@ import { Newsletter } from '../components/sections/Newsletter'
 import { SiteFooter as Footer } from '../components/layout/SiteFooter'
 import { Stats } from '../components/sections/Stats'
 import { Heart, ShieldCheck, TrendingUp, Users, Home, Building2, GraduationCap, Stethoscope, Briefcase, ShoppingBag } from 'lucide-react'
+import { bannerProps, webp } from '../utils/image'
 
 export function AboutUs() {
   const values = [
@@ -71,7 +72,9 @@ export function AboutUs() {
         <div className="w-full bg-[#F9F9FA] m-0 p-0">
           <div className="max-w-[1280px] lg:max-w-[1400px] xl:max-w-[1536px] mx-auto">
             <img
-              src="/images/about.png"
+              {...bannerProps('/images/about.png')}
+              fetchPriority="high"
+              decoding="async"
               alt="About PRINTER GUIDES HUB"
               className="w-full h-auto block rounded-none select-none object-contain"
               style={{ imageRendering: '-webkit-optimize-contrast' }}
@@ -114,7 +117,11 @@ export function AboutUs() {
               {/* Right Side: Uploaded Image (No Extra Box or Container Wrapper) */}
               <div className="lg:col-span-5 flex justify-center lg:justify-end">
                 <img
-                  src="/images/about_hero_person.jpg"
+                  src={webp('/images/about_hero_person.jpg')}
+                  width={683}
+                  height={1024}
+                  loading="lazy"
+                  decoding="async"
                   alt="PRINTER GUIDES HUB Printing Specialists"
                   className="w-full h-auto max-h-[520px] object-contain rounded-3xl drop-shadow-2xl border border-white/20"
                 />

@@ -14,13 +14,10 @@ export function Hero() {
       className="relative isolate overflow-hidden flex items-center min-h-[600px] sm:min-h-[620px] lg:min-h-[680px] pt-[112px] sm:pt-[120px] lg:pt-[128px] pb-16 sm:pb-20 bg-white font-['Manrope',sans-serif]"
       aria-label="Printer Guides Hub – HP printers and genuine supplies"
     >
-      {/* Preload hero background for zero layout shift */}
-      <link rel="preload" as="image" href="/images/TRY.png" />
-
       {/* Full-width background image, starting right below the fixed header so no part of it is hidden */}
       <div
         aria-hidden="true"
-        className="absolute inset-x-0 bottom-0 top-[73px] sm:top-[81px] -z-10 bg-[#111827] bg-[url('/images/TRY.png')] bg-cover bg-no-repeat bg-[position:72%_center] sm:bg-[position:80%_center] lg:bg-right"
+        className="absolute inset-x-0 bottom-0 top-[73px] sm:top-[81px] -z-10 bg-[#111827] bg-[url('/images/TRY.webp')] bg-cover bg-no-repeat bg-[position:72%_center] sm:bg-[position:80%_center] lg:bg-right"
       >
         {/* Readability overlay: charcoal fades from the left so the image stays visible on the right */}
         <div className="absolute inset-0 bg-gradient-to-r from-[#111827]/90 via-[#111827]/70 to-[#111827]/25 lg:from-[#111827]/85 lg:via-[#111827]/50 lg:to-transparent" />

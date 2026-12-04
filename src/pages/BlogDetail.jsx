@@ -5,6 +5,7 @@ import { SiteFooter as Footer } from '../components/layout/SiteFooter'
 import { Newsletter } from '../components/sections/Newsletter'
 import { blogsData } from '../data/blogs'
 import { Calendar, Clock, User, ArrowLeft, ArrowRight, List, Share2, Facebook, Linkedin, Twitter, Mail, Copy, Check } from 'lucide-react'
+import { webp } from '../utils/image'
 
 export function BlogDetail() {
   const { slug } = useParams()
@@ -103,7 +104,9 @@ export function BlogDetail() {
           {/* Featured Image */}
           <div className="w-full aspect-[16/9] sm:aspect-[21/9] rounded-[24px] overflow-hidden mb-8 border border-brand-200/80 shadow-xs">
             <img
-              src={blog.image}
+              src={webp(blog.image)}
+              fetchPriority="high"
+              decoding="async"
               alt={blog.title}
               className="w-full h-full object-cover"
             />
@@ -283,7 +286,9 @@ export function BlogDetail() {
                 >
                   <Link to={`/blog/${rel.slug}`} className="relative aspect-video overflow-hidden block">
                     <img
-                      src={rel.image}
+                      src={webp(rel.image)}
+                      loading="lazy"
+                      decoding="async"
                       alt={rel.title}
                       className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                     />

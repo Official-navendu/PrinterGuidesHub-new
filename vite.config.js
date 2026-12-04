@@ -6,6 +6,22 @@ import orderHandler from './api/orders/create.js'
 // https://vite.dev/config/
 export default defineConfig(() => {
   return {
+    build: {
+      // Hashed build output goes to /static so it can be cached as immutable without touching
+      // the un-hashed files in public/assets (see vercel.json, public/_headers, public/.htaccess).
+      assetsDir: 'static',
+      rollupOptions: {
+        output: {
+          // Stable vendor chunks: they change rarely, so browsers keep them cached across deploys.
+          manualChunks(id) {
+            if (!id.includes('node_modules')) return
+            if (/[\/]node_modules[\/](react|react-dom|scheduler|react-router|react-router-dom|@remix-run|cookie|set-cookie-parser|turbo-stream)[\/]/.test(id)) return 'react-vendor'
+            if (id.includes('framer-motion') || id.includes('motion-dom') || id.includes('motion-utils')) return 'motion'
+            if (id.includes('swiper')) return 'swiper'
+          }
+        }
+      }
+    },
     plugins: [
       react(),
       tailwindcss(),

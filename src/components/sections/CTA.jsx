@@ -2,6 +2,7 @@ import React from 'react'
 import { Button } from '../ui/Button'
 import { Link } from 'react-router-dom'
 import { MessageSquare, ArrowRight } from 'lucide-react'
+import { webp } from '../../utils/image'
 
 export function CTA() {
   return (
@@ -61,7 +62,11 @@ export function CTA() {
 
               {/* Printer Cutout Image with Subtle Rounded Corners */}
               <img
-                src="/images/cta_printer.webp"
+                src={webp('/images/cta_printer.webp', '800')}
+                width={1200}
+                height={896}
+                loading="lazy"
+                decoding="async"
                 alt="Printer Solutions"
                 className="w-full h-auto object-contain rounded-2xl relative z-10 drop-shadow-md"
               />

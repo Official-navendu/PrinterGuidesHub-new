@@ -31,6 +31,21 @@
     <meta name="twitter:image:alt" content="Printer Guides Hub logo" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Printer Guides Hub","url":"https://printerguideshub.com/","logo":"https://printerguideshub.com/images/logo-main.png"}</script>
 
+    <!-- Start downloading the main (LCP) image of editable pages before the page script has loaded. -->
+    <script>
+      (function () {
+        var p = location.pathname.replace(/\/+$/, '') || '/';
+        var b = function (n) { return { href: '/images/' + n + '-1920.webp', srcset: '/images/' + n + '-768.webp 768w, /images/' + n + '-1280.webp 1280w, /images/' + n + '-1920.webp 1920w', sizes: '(min-width: 1536px) 1536px, 100vw' }; };
+        var map = { '/': { href: '/images/TRY.webp' }, '/shop': b('shop-top-banner'), '/categories': b('categories'), '/solutions': b('solutions'), '/about': b('about'), '/about-us': b('about'), '/contact': b('contact'), '/contact-us': b('contact') };
+        var img = map[p];
+        if (!img) return;
+        var l = document.createElement('link');
+        l.rel = 'preload'; l.as = 'image'; l.href = img.href; l.setAttribute('fetchpriority', 'high');
+        if (img.srcset) { l.setAttribute('imagesrcset', img.srcset); l.setAttribute('imagesizes', img.sizes); }
+        document.head.appendChild(l);
+      })();
+    </script>
+
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-J3RZ5NY3EQ"></script>
     <script>
@@ -43,7 +58,7 @@
     <!-- Google Fonts: Manrope -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   </head>
   <body class="bg-[#F8FAFC] text-slate-800 font-['Manrope',sans-serif] antialiased selection:bg-[#0086D6] selection:text-white overflow-x-hidden min-h-screen">
     <div id="root"></div>
