@@ -20,10 +20,10 @@ export function ProductCard({ product }) {
   return (
     <div
       onClick={handleCardClick}
-      className="bg-white rounded-xl border border-slate-200/80 p-4 flex flex-col justify-between h-full shadow-xs hover:shadow-md transition-all duration-300 group hover:-translate-y-1 cursor-pointer select-none"
+      className="bg-white rounded-xl border border-brand-200/80 p-4 flex flex-col justify-between h-full shadow-xs hover:shadow-md transition-all duration-300 group hover:-translate-y-1 cursor-pointer select-none"
     >
       <div>
-        <div className="w-full h-44 bg-slate-50/50 rounded-lg p-3 flex items-center justify-center mb-4 overflow-hidden group-hover:bg-blue-50/20 transition-colors duration-300">
+        <div className="w-full h-44 bg-brand-50/50 rounded-lg p-3 flex items-center justify-center mb-4 overflow-hidden group-hover:bg-brand-50/20 transition-colors duration-300">
           <img
             src={image}
             alt={name}
@@ -31,21 +31,21 @@ export function ProductCard({ product }) {
             loading="lazy"
           />
         </div>
-        <h3 className="font-bold text-[#003B71] text-sm md:text-base leading-snug line-clamp-1 group-hover:text-[#0086D6] transition-colors">
+        <h3 className="font-bold text-[#111827] text-sm md:text-base leading-snug line-clamp-1 group-hover:text-[#F97316] transition-colors">
           {name}
         </h3>
-        <p className="text-xs text-slate-500 mt-1 mb-3 line-clamp-1 font-normal">
+        <p className="text-xs text-ink-500 mt-1 mb-3 line-clamp-1 font-normal">
           {subtitle}
         </p>
       </div>
 
       <div>
         <div className="flex items-baseline gap-2 mb-3">
-          <span className="font-extrabold text-slate-900 text-base md:text-lg">
+          <span className="font-extrabold text-[#111827] text-base md:text-lg">
             ${price.toFixed(2)}
           </span>
           {originalPrice && (
-            <span className="text-xs text-slate-400 line-through">
+            <span className="text-xs text-ink-400 line-through">
               ${originalPrice.toFixed(2)}
             </span>
           )}

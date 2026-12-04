@@ -20,13 +20,13 @@ export function Products() {
       {/* Header */}
       <div className="flex items-center justify-between gap-4 mb-4">
         <div>
-          <h2 className="text-xl sm:text-2xl lg:text-3xl font-extrabold text-[#003B71] tracking-tight uppercase">
-            SHOP BESTSELLING <span className="text-[#0086D6]">PRINTERS</span>
+          <h2 className="text-xl sm:text-2xl lg:text-3xl font-extrabold text-[#111827] tracking-tight uppercase">
+            SHOP BESTSELLING <span className="text-[#F97316]">PRINTERS</span>
           </h2>
         </div>
         <Link
           to="/shop"
-          className="inline-flex items-center text-[11px] font-extrabold text-slate-700 hover:text-[#0086D6] uppercase tracking-wider transition-colors gap-1"
+          className="inline-flex items-center text-[11px] font-extrabold text-ink-700 hover:text-[#F97316] uppercase tracking-wider transition-colors gap-1"
         >
           <span>View All Products</span>
           <ChevronRight className="w-3.5 h-3.5" />
@@ -42,8 +42,8 @@ export function Products() {
             className={cn(
               'px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap transition-all duration-200 cursor-pointer select-none',
               activeTab === tab.id
-                ? 'bg-[#0086D6] text-white shadow-sm'
-                : 'bg-white text-slate-600 hover:bg-slate-100 border border-slate-200'
+                ? 'bg-[#F97316] text-white shadow-sm'
+                : 'bg-white text-ink-600 hover:bg-brand-100 border border-brand-200'
             )}
           >
             {tab.label}
@@ -59,7 +59,7 @@ export function Products() {
       </div>
 
       {/* Official HP Partner Lineup Banner */}
-      <div className="mt-8 sm:mt-10 overflow-hidden rounded-2xl sm:rounded-3xl border border-slate-200/80 shadow-lg bg-white">
+      <div className="mt-8 sm:mt-10 overflow-hidden rounded-2xl sm:rounded-3xl border border-brand-200/80 shadow-lg bg-white">
         <a
           href="https://locator.hp.com/us/en/?ml___task=search_zip&ml___id=577399&ml___ml_skip_interstitial=1&ml___url_share_action=1&ml___lang=en-US%20(1)&ml___redirect_commercial_destination_Itemid=1"
           target="_blank"

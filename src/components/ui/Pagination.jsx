@@ -39,8 +39,8 @@ export function Pagination({ currentPage, totalPages, onPageChange }) {
         disabled={currentPage === 1}
         className={`inline-flex items-center gap-1 px-4 py-2 rounded-xl text-xs font-extrabold uppercase tracking-wider transition-all duration-200 ${
           currentPage === 1
-            ? 'bg-slate-100 text-slate-400 cursor-not-allowed border border-slate-200/50'
-            : 'bg-white text-slate-700 hover:bg-[#0086D6] hover:text-white border border-slate-200 shadow-xs cursor-pointer'
+            ? 'bg-brand-100 text-ink-400 cursor-not-allowed border border-brand-200/50'
+            : 'bg-white text-ink-700 hover:bg-[#F97316] hover:text-white border border-brand-200 shadow-xs cursor-pointer'
         }`}
       >
         <ChevronLeft className="w-4 h-4" />
@@ -55,8 +55,8 @@ export function Pagination({ currentPage, totalPages, onPageChange }) {
             onClick={() => handlePageClick(page)}
             className={`w-9 h-9 rounded-xl text-xs font-black transition-all duration-200 cursor-pointer ${
               currentPage === page
-                ? 'bg-[#0086D6] text-white shadow-md shadow-[#0086D6]/30 border border-[#0086D6]'
-                : 'bg-white text-slate-700 hover:bg-slate-100 border border-slate-200/80 shadow-xs'
+                ? 'bg-[#F97316] text-white shadow-md shadow-[#F97316]/30 border border-[#F97316]'
+                : 'bg-white text-ink-700 hover:bg-brand-100 border border-brand-200/80 shadow-xs'
             }`}
           >
             {page}
@@ -70,8 +70,8 @@ export function Pagination({ currentPage, totalPages, onPageChange }) {
         disabled={currentPage === totalPages}
         className={`inline-flex items-center gap-1 px-4 py-2 rounded-xl text-xs font-extrabold uppercase tracking-wider transition-all duration-200 ${
           currentPage === totalPages
-            ? 'bg-slate-100 text-slate-400 cursor-not-allowed border border-slate-200/50'
-            : 'bg-white text-slate-700 hover:bg-[#0086D6] hover:text-white border border-slate-200 shadow-xs cursor-pointer'
+            ? 'bg-brand-100 text-ink-400 cursor-not-allowed border border-brand-200/50'
+            : 'bg-white text-ink-700 hover:bg-[#F97316] hover:text-white border border-brand-200 shadow-xs cursor-pointer'
         }`}
       >
         <span>Next</span>

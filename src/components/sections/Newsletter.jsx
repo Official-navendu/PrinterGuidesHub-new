@@ -16,19 +16,19 @@ export function Newsletter() {
 
   return (
     <section className="max-w-[1536px] 2xl:max-w-[1600px] mx-auto px-4 sm:px-6 md:px-8 xl:px-12 2xl:px-16 mt-8 -mb-[24px] sm:-mb-[30px] relative z-20">
-      <div className="bg-white rounded-2xl shadow-md shadow-slate-200/40 border border-slate-100 py-7 md:py-9 px-6 md:px-8">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 divide-y sm:divide-y-0 sm:divide-x divide-slate-100 items-center">
+      <div className="bg-white rounded-2xl shadow-md shadow-brand-200/40 border border-brand-100 py-7 md:py-9 px-6 md:px-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 divide-y sm:divide-y-0 sm:divide-x divide-brand-100 items-center">
           
           {/* Column 1: Icon & Header */}
           <div className="flex items-center gap-3.5">
-            <div className="w-10 h-10 rounded-xl bg-blue-50/80 border border-blue-100 flex items-center justify-center text-[#0086D6] shrink-0">
+            <div className="w-10 h-10 rounded-xl bg-brand-50/80 border border-brand-100 flex items-center justify-center text-[#F97316] shrink-0">
               <Mail className="w-5 h-5" />
             </div>
             <div>
-              <h4 className="font-extrabold text-slate-900 text-xs tracking-wider uppercase">
+              <h4 className="font-extrabold text-[#111827] text-xs tracking-wider uppercase">
                 STAY UPDATED
               </h4>
-              <p className="text-[11px] text-slate-500 font-normal mt-0.5">
+              <p className="text-[11px] text-ink-500 font-normal mt-0.5">
                 Subscribe for exclusive offers & updates.
               </p>
             </div>
@@ -48,7 +48,7 @@ export function Newsletter() {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="Enter your email address..."
-                className="w-full bg-slate-50 border border-slate-200/80 rounded-xl px-3.5 py-2.5 text-xs text-slate-800 placeholder-slate-400 focus:outline-none focus:border-[#0086D6] font-medium"
+                className="w-full bg-brand-50 border border-brand-200/80 rounded-xl px-3.5 py-2.5 text-xs text-[#111827] placeholder-ink-400 focus:outline-none focus:border-[#F97316] font-medium"
               />
             )}
           </div>
@@ -66,13 +66,13 @@ export function Newsletter() {
           </div>
 
           {/* Column 4: Trust Information */}
-          <div className="pt-3 sm:pt-0 sm:pl-5 lg:pl-6 flex flex-col gap-1 text-[11px] text-slate-500 font-medium">
+          <div className="pt-3 sm:pt-0 sm:pl-5 lg:pl-6 flex flex-col gap-1 text-[11px] text-ink-500 font-medium">
             <div className="flex items-center gap-1.5">
-              <ShieldCheck className="w-3.5 h-3.5 text-[#0086D6] shrink-0" />
+              <ShieldCheck className="w-3.5 h-3.5 text-[#F97316] shrink-0" />
               <span>100% Spam Free</span>
             </div>
             <div className="flex items-center gap-1.5">
-              <Lock className="w-3.5 h-3.5 text-[#0086D6] shrink-0" />
+              <Lock className="w-3.5 h-3.5 text-[#F97316] shrink-0" />
               <span>Privacy Guaranteed</span>
             </div>
           </div>

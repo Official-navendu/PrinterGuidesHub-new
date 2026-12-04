@@ -8,12 +8,12 @@ export function Categories() {
     <section id="categories" className="py-10 max-w-[1536px] 2xl:max-w-[1600px] mx-auto px-4 sm:px-6 md:px-8 xl:px-12 2xl:px-16">
       {/* Header */}
       <div className="flex items-center justify-between gap-4 mb-6">
-        <h2 className="text-xl sm:text-2xl lg:text-3xl font-extrabold text-[#003B71] tracking-tight uppercase">
-          WHAT WE <span className="text-[#0086D6]">SELL</span>
+        <h2 className="text-xl sm:text-2xl lg:text-3xl font-extrabold text-[#111827] tracking-tight uppercase">
+          WHAT WE <span className="text-[#F97316]">SELL</span>
         </h2>
         <Link
           to="/categories"
-          className="inline-flex items-center text-[11px] font-extrabold text-slate-700 hover:text-[#0086D6] uppercase tracking-wider transition-colors gap-1"
+          className="inline-flex items-center text-[11px] font-extrabold text-ink-700 hover:text-[#F97316] uppercase tracking-wider transition-colors gap-1"
         >
           <span>View All Categories</span>
           <ChevronRight className="w-3.5 h-3.5" />
@@ -26,10 +26,10 @@ export function Categories() {
           <Link
             key={cat.id}
             to={cat.link}
-            className="bg-white rounded-2xl border border-slate-200/90 p-5 flex flex-col justify-between shadow-xs hover:shadow-xl transition-all duration-300 group text-center cursor-pointer hover:-translate-y-1"
+            className="bg-white rounded-2xl border border-brand-200/90 p-5 flex flex-col justify-between shadow-xs hover:shadow-xl transition-all duration-300 group text-center cursor-pointer hover:-translate-y-1"
           >
             <div>
-              <div className="w-full h-36 sm:h-40 bg-slate-50 rounded-xl p-3 flex items-center justify-center mb-4 group-hover:bg-blue-50/30 transition-colors">
+              <div className="w-full h-36 sm:h-40 bg-brand-50 rounded-xl p-3 flex items-center justify-center mb-4 group-hover:bg-brand-50/30 transition-colors">
                 <img
                   src={cat.image}
                   alt={cat.title}
@@ -37,10 +37,10 @@ export function Categories() {
                   loading="lazy"
                 />
               </div>
-              <h3 className="font-extrabold text-[#003B71] text-sm tracking-wide uppercase group-hover:text-[#0086D6] transition-colors mb-1.5">
+              <h3 className="font-extrabold text-[#111827] text-sm tracking-wide uppercase group-hover:text-[#F97316] transition-colors mb-1.5">
                 {cat.title}
               </h3>
-              <p className="text-xs text-slate-500 font-medium leading-relaxed line-clamp-2">
+              <p className="text-xs text-ink-500 font-medium leading-relaxed line-clamp-2">
                 {cat.description}
               </p>
             </div>

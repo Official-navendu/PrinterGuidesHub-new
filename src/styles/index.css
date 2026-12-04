@@ -4,11 +4,22 @@
 @theme {
   --font-sans: 'Manrope', sans-serif;
   --font-display: 'Manrope', sans-serif;
-  --color-primary: #0086D6;
-  --color-primary-hover: #003B71;
-  --color-primary-dark: #003B71;
-  --color-secondary-navy: #003B71;
-  --color-accent-cyan: #00AEEF;
+  --color-primary: #F97316;
+  --color-primary-hover: #111827;
+  --color-primary-dark: #111827;
+  --color-secondary-navy: #111827;
+  --color-accent-cyan: #FFB020;
+
+  /* Printer Guides Hub neutral surfaces & borders (derived from charcoal #111827), editable pages only */
+  --color-brand-50: #F9F9FA;
+  --color-brand-100: #F3F3F4;
+  --color-brand-200: #E2E3E5;
+
+  /* Text tones (derived from slate #374151), editable pages only */
+  --color-ink-400: #69707C;
+  --color-ink-500: #555E6B;
+  --color-ink-600: #374151;
+  --color-ink-700: #374151;
 }
 
 *,
@@ -76,7 +87,7 @@
 }
 
 .swiper-pagination-bullet-active {
-  background: #0086D6 !important;
+  background: #F97316 !important;
   opacity: 1 !important;
   width: 24px !important;
   border-radius: 6px !important;

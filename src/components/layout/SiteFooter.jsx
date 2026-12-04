@@ -4,8 +4,36 @@ import { Globe, Phone, MapPin, ChevronDown, ShieldCheck } from 'lucide-react'
 import { cn } from '../../utils/cn'
 import { SiteLogo } from '../ui/SiteLogo'
 
+// Footer colour classes (Printer Guides Hub orange/charcoal theme), shared by every page that renders SiteFooter.
+const THEMES = {
+  brand: {
+    footer: 'bg-[#111827] text-white/70 pt-16 sm:pt-20 pb-6 border-t border-[#F97316]/30 relative z-10',
+    noticeBox: 'mb-10 p-4 sm:p-5 rounded-2xl bg-white/5 border border-[#F97316]/40 shadow-md',
+    noticeIcon: 'w-5 h-5 text-[#FFB020] shrink-0 mt-0.5',
+    noticeText: 'text-[11px] sm:text-xs text-white/80 leading-relaxed font-medium',
+    noticeTitle: 'font-extrabold text-[#FFB020] uppercase tracking-wider block mb-1',
+    intro: 'text-[11px] text-white/70 leading-relaxed font-medium',
+    chevron: 'w-4 h-4 md:hidden text-white/50',
+    navLink: 'hover:text-[#F97316] transition-colors',
+    contactIcon: 'w-4 h-4 text-[#FFB020] shrink-0 mt-0.5',
+    contactLink: 'hover:text-[#F97316] transition-colors',
+    contactPhone: 'hover:text-[#F97316] transition-colors whitespace-nowrap',
+    bottomBar: 'pt-6 border-t border-[#F97316]/30 flex flex-col md:flex-row items-center justify-between gap-4 text-[11px]',
+    copyright: 'text-white/70 font-medium',
+    badge: 'px-2 py-1 bg-white/5 border border-[#F97316]/40 rounded font-bold text-[9px] text-white'
+  }
+}
+
+// Business contact details shown in the footer on every page that renders SiteFooter.
+const CONTACT = {
+  phone: '1833-235-5889',
+  tel: 'tel:18332355889',
+  address: '32850 Mesa Dr, Lake Elsinore, CA 92530'
+}
+
 export function SiteFooter() {
   const [openSection, setOpenSection] = useState(null)
+  const t = THEMES.brand
 
   const toggleMobileSection = (title) => {
     setOpenSection(openSection === title ? null : title)
@@ -34,14 +62,14 @@ export function SiteFooter() {
   ]
 
   return (
-    <footer className="bg-[#003B71] text-slate-300 pt-16 sm:pt-20 pb-6 border-t border-[#0086D6]/30 relative z-10">
+    <footer className={t.footer}>
       <div className="max-w-[1536px] 2xl:max-w-[1600px] mx-auto px-4 sm:px-6 md:px-8 xl:px-12 2xl:px-16">
         {/* Highlighted Top Disclaimer Box */}
-        <div className="mb-10 p-4 sm:p-5 rounded-2xl bg-[#002952] border border-[#0086D6]/40 shadow-md">
+        <div className={t.noticeBox}>
           <div className="flex items-start gap-3">
-            <ShieldCheck className="w-5 h-5 text-[#00AEEF] shrink-0 mt-0.5" />
-            <div className="text-[11px] sm:text-xs text-slate-200 leading-relaxed font-medium">
-              <span className="font-extrabold text-[#00AEEF] uppercase tracking-wider block mb-1">
+            <ShieldCheck className={t.noticeIcon} />
+            <div className={t.noticeText}>
+              <span className={t.noticeTitle}>
                 IMPORTANT DISCLAIMER &amp; NOTICE
               </span>
               <p>
@@ -57,7 +85,7 @@ export function SiteFooter() {
             <Link to="/" className="inline-block mb-4" aria-label="Printer Guides Hub Home">
               <SiteLogo className="h-16 sm:h-20" loading="lazy" />
             </Link>
-            <p className="text-[11px] text-slate-300 leading-relaxed font-medium">
+            <p className={t.intro}>
               Your trusted partner for printers, supplies, and accessories.
             </p>
           </div>
@@ -71,12 +99,12 @@ export function SiteFooter() {
               <h4 className="font-extrabold text-white text-xs uppercase tracking-wider mb-3">
                 SHOP
               </h4>
-              <ChevronDown className="w-4 h-4 md:hidden text-slate-400" />
+              <ChevronDown className={t.chevron} />
             </div>
             <ul className={cn('space-y-2 text-[11px]', openSection === 'SHOP' ? 'block' : 'hidden md:block')}>
               {shopLinks.map((link) => (
                 <li key={link.name}>
-                  <Link to={link.href} className="hover:text-[#0086D6] transition-colors">
+                  <Link to={link.href} className={t.navLink}>
                     {link.name}
                   </Link>
                 </li>
@@ -93,12 +121,12 @@ export function SiteFooter() {
               <h4 className="font-extrabold text-white text-xs uppercase tracking-wider mb-3">
                 COMPANY
               </h4>
-              <ChevronDown className="w-4 h-4 md:hidden text-slate-400" />
+              <ChevronDown className={t.chevron} />
             </div>
             <ul className={cn('space-y-2 text-[11px]', openSection === 'COMPANY' ? 'block' : 'hidden md:block')}>
               {companyLinks.map((link) => (
                 <li key={link.name}>
-                  <Link to={link.href} className="hover:text-[#0086D6] transition-colors">
+                  <Link to={link.href} className={t.navLink}>
                     {link.name}
                   </Link>
                 </li>
@@ -115,12 +143,12 @@ export function SiteFooter() {
               <h4 className="font-extrabold text-white text-xs uppercase tracking-wider mb-3">
                 SUPPORT
               </h4>
-              <ChevronDown className="w-4 h-4 md:hidden text-slate-400" />
+              <ChevronDown className={t.chevron} />
             </div>
             <ul className={cn('space-y-2 text-[11px]', openSection === 'SUPPORT' ? 'block' : 'hidden md:block')}>
               {supportLinks.map((link) => (
                 <li key={link.name}>
-                  <Link to={link.href} className="hover:text-[#0086D6] transition-colors">
+                  <Link to={link.href} className={t.navLink}>
                     {link.name}
                   </Link>
                 </li>
@@ -135,21 +163,21 @@ export function SiteFooter() {
             </h4>
             <ul className="space-y-3 text-[11px]">
               <li className="flex items-start gap-2.5">
-                <Globe className="w-4 h-4 text-[#00AEEF] shrink-0 mt-0.5" />
-                <a href="https://printerguideshub.com" target="_blank" rel="noopener noreferrer" className="hover:text-[#00AEEF] transition-colors">
+                <Globe className={t.contactIcon} />
+                <a href="https://printerguideshub.com" target="_blank" rel="noopener noreferrer" className={t.contactLink}>
                   printerguideshub.com
                 </a>
               </li>
               <li className="flex items-start gap-2.5">
-                <Phone className="w-4 h-4 text-[#00AEEF] shrink-0 mt-0.5" />
-                <a href="tel:+12137565298" className="hover:text-[#00AEEF] transition-colors whitespace-nowrap">
-                  +1 213-756-5298
+                <Phone className={t.contactIcon} />
+                <a href={CONTACT.tel} className={t.contactPhone}>
+                  {CONTACT.phone}
                 </a>
               </li>
               <li className="flex items-start gap-2.5">
-                <MapPin className="w-4 h-4 text-[#00AEEF] shrink-0 mt-0.5" />
+                <MapPin className={t.contactIcon} />
                 <span className="leading-relaxed">
-                  8787 Shenandoah Park Dr, Apt 826, Shenandoah, TX
+                  {CONTACT.address}
                 </span>
               </li>
             </ul>
@@ -157,12 +185,12 @@ export function SiteFooter() {
         </div>
 
         {/* Copyright & Payment Badges */}
-        <div className="pt-6 border-t border-[#0086D6]/30 flex flex-col md:flex-row items-center justify-between gap-4 text-[11px]">
-          <p className="text-slate-300 font-medium">
+        <div className={t.bottomBar}>
+          <p className={t.copyright}>
             © 2026 Printer Guides Hub. All Rights Reserved.
           </p>
           <div className="flex items-center gap-2">
-            <span className="px-2 py-1 bg-[#002952] border border-[#0086D6]/40 rounded font-bold text-[9px] text-white">Pay on Delivery</span>
+            <span className={t.badge}>Pay on Delivery</span>
           </div>
         </div>
       </div>

@@ -122,26 +122,26 @@ export function ProductDetails() {
   const whatsIncluded = (product.whatsIncluded && product.whatsIncluded.length > 0) ? product.whatsIncluded : defaultWhatsIncluded
 
   return (
-    <div className="min-h-screen bg-[#F8FAFC] text-slate-800 flex flex-col font-['Manrope',sans-serif] selection:bg-[#0086D6] selection:text-white">
+    <div className="min-h-screen bg-[#F9F9FA] text-[#111827] flex flex-col font-['Manrope',sans-serif] selection:bg-[#F97316] selection:text-white">
       <Navbar />
 
       <main className="flex-grow pt-28 pb-16">
         <div className="max-w-[1536px] 2xl:max-w-[1600px] mx-auto px-4 sm:px-6 md:px-8 xl:px-12 2xl:px-16">
           
           {/* Breadcrumb Navigation */}
-          <div className="mb-6 flex items-center gap-2 text-xs font-bold text-slate-500">
+          <div className="mb-6 flex items-center gap-2 text-xs font-bold text-ink-500">
             <button
               onClick={() => navigate(-1)}
-              className="inline-flex items-center gap-1.5 text-slate-600 hover:text-[#0086D6] cursor-pointer"
+              className="inline-flex items-center gap-1.5 text-ink-600 hover:text-[#F97316] cursor-pointer"
             >
               <ArrowLeft className="w-3.5 h-3.5" /> Back
             </button>
             <span>/</span>
-            <Link to="/shop" className="hover:text-[#0086D6]">Shop</Link>
+            <Link to="/shop" className="hover:text-[#F97316]">Shop</Link>
             <span>/</span>
-            <Link to={`/category/${product.category}`} className="hover:text-[#0086D6] capitalize">{product.categoryName || product.category}</Link>
+            <Link to={`/category/${product.category}`} className="hover:text-[#F97316] capitalize">{product.categoryName || product.category}</Link>
             <span>/</span>
-            <span className="text-slate-900 line-clamp-1">{product.name}</span>
+            <span className="text-[#111827] line-clamp-1">{product.name}</span>
           </div>
 
           {/* Main Top Section */}
@@ -150,9 +150,9 @@ export function ProductDetails() {
               
               {/* Left Side: Product Gallery */}
               <div className="lg:col-span-6 space-y-4">
-                <div className="relative aspect-square w-full bg-white rounded-2xl overflow-hidden border border-slate-200/80 shadow-xs flex items-center justify-center p-6">
+                <div className="relative aspect-square w-full bg-white rounded-2xl overflow-hidden border border-brand-200/80 shadow-xs flex items-center justify-center p-6">
                   {product.discountBadge && (
-                    <span className="absolute top-4 left-4 z-10 text-[10px] font-extrabold uppercase tracking-wider bg-[#0086D6] text-white px-3 py-1 rounded-full shadow-xs">
+                    <span className="absolute top-4 left-4 z-10 text-[10px] font-extrabold uppercase tracking-wider bg-[#F97316] text-white px-3 py-1 rounded-full shadow-xs">
                       {product.discountBadge}
                     </span>
                   )}
@@ -173,10 +173,10 @@ export function ProductDetails() {
                       <button
                         key={idx}
                         onClick={() => handleImageChange(idx)}
-                        className={`relative w-[70px] h-[70px] sm:w-[90px] sm:h-[90px] rounded-[12px] bg-white border overflow-hidden shrink-0 transition-all duration-200 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0086D6] ${
+                        className={`relative w-[70px] h-[70px] sm:w-[90px] sm:h-[90px] rounded-[12px] bg-white border overflow-hidden shrink-0 transition-all duration-200 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F97316] ${
                           selectedImageIndex === idx
-                            ? 'border-2 border-[#0086D6]'
-                            : 'border-slate-200 hover:border-slate-300'
+                            ? 'border-2 border-[#F97316]'
+                            : 'border-brand-200 hover:border-brand-200'
                         }`}
                       >
                         <img
@@ -195,41 +195,41 @@ export function ProductDetails() {
                 
                 <div>
                   <div className="flex items-center gap-2 mb-2">
-                    <span className="text-[11px] font-extrabold uppercase tracking-widest text-[#0086D6] bg-blue-50 border border-blue-100 px-2.5 py-0.5 rounded-full">
+                    <span className="text-[11px] font-extrabold uppercase tracking-widest text-[#F97316] bg-brand-50 border border-brand-100 px-2.5 py-0.5 rounded-full">
                       {product.brand || 'HP'}
                     </span>
-                    <span className="text-xs text-slate-400 font-semibold">
+                    <span className="text-xs text-ink-400 font-semibold">
                       SKU: {product.sku}
                     </span>
                   </div>
-                  <h1 className="text-2xl sm:text-3xl font-black text-[#003B71] tracking-tight leading-tight">
+                  <h1 className="text-2xl sm:text-3xl font-black text-[#111827] tracking-tight leading-tight">
                     {product.name}
                   </h1>
                 </div>
 
                 {/* Rating & Stock Status */}
                 <div className="flex items-center gap-4 text-xs">
-                  <div className="flex items-center gap-1 text-amber-400">
+                  <div className="flex items-center gap-1 text-[#FFB020]">
                     {[...Array(5)].map((_, i) => (
                       <Star key={i} className="w-4 h-4 fill-current" />
                     ))}
-                    <span className="font-extrabold text-slate-900 ml-1">
+                    <span className="font-extrabold text-[#111827] ml-1">
                       {product.rating || 4.9} ({product.reviewCount || 240} Reviews)
                     </span>
                   </div>
-                  <span className="text-slate-300">|</span>
+                  <span className="text-brand-200">|</span>
                   <span className="font-bold text-emerald-600 flex items-center gap-1">
                     <Check className="w-3.5 h-3.5" /> {product.availability || 'In Stock & Ready to Ship'}
                   </span>
                 </div>
 
                 {/* Pricing */}
-                <div className="flex items-baseline gap-3 pt-2 border-t border-slate-200/80">
-                  <span className="text-3xl font-black text-slate-900">
+                <div className="flex items-baseline gap-3 pt-2 border-t border-brand-200/80">
+                  <span className="text-3xl font-black text-[#111827]">
                     ${product.price.toFixed(2)}
                   </span>
                   {product.originalPrice && (
-                    <span className="text-base text-slate-400 line-through">
+                    <span className="text-base text-ink-400 line-through">
                       ${product.originalPrice.toFixed(2)}
                     </span>
                   )}
@@ -241,32 +241,32 @@ export function ProductDetails() {
                 </div>
 
                 {/* Key Features Quick Checklist */}
-                <ul className="space-y-2 text-xs text-slate-700 font-medium pt-1">
+                <ul className="space-y-2 text-xs text-ink-700 font-medium pt-1">
                   {featureList.slice(0, 4).map((feat, idx) => (
                     <li key={idx} className="flex items-center gap-2">
-                      <Check className="w-4 h-4 text-[#0086D6] shrink-0" />
+                      <Check className="w-4 h-4 text-[#F97316] shrink-0" />
                       <span>{feat}</span>
                     </li>
                   ))}
                 </ul>
 
                 {/* Quantity Selector & Action Buttons */}
-                <div className="space-y-3 pt-4 border-t border-slate-200/80">
+                <div className="space-y-3 pt-4 border-t border-brand-200/80">
                   <div className="flex flex-wrap items-center gap-4">
-                    <div className="flex items-center border border-slate-200 rounded-xl bg-white p-1">
+                    <div className="flex items-center border border-brand-200 rounded-xl bg-white p-1">
                       <button
                         onClick={() => setQuantity(Math.max(1, quantity - 1))}
-                        className="p-2 text-slate-600 hover:bg-slate-100 rounded-lg transition-colors cursor-pointer"
+                        className="p-2 text-ink-600 hover:bg-brand-100 rounded-lg transition-colors cursor-pointer"
                         aria-label="Decrease quantity"
                       >
                         <Minus className="w-4 h-4" />
                       </button>
-                      <span className="px-4 text-sm font-extrabold text-slate-900">
+                      <span className="px-4 text-sm font-extrabold text-[#111827]">
                         {quantity}
                       </span>
                       <button
                         onClick={() => setQuantity(quantity + 1)}
-                        className="p-2 text-slate-600 hover:bg-slate-100 rounded-lg transition-colors cursor-pointer"
+                        className="p-2 text-ink-600 hover:bg-brand-100 rounded-lg transition-colors cursor-pointer"
                         aria-label="Increase quantity"
                       >
                         <Plus className="w-4 h-4" />
@@ -277,7 +277,7 @@ export function ProductDetails() {
                       variant="primary"
                       size="lg"
                       onClick={handleAddToCart}
-                      className="flex-1 uppercase font-extrabold tracking-wider px-6 py-3.5 shadow-md shadow-[#0086D6]/20 cursor-pointer"
+                      className="flex-1 uppercase font-extrabold tracking-wider px-6 py-3.5 shadow-md shadow-[#F97316]/20 cursor-pointer"
                       icon={ShoppingCart}
                     >
                       Add To Cart
@@ -286,29 +286,29 @@ export function ProductDetails() {
 
                   <button
                     onClick={handleBuyNow}
-                    className="w-full bg-[#003B71] hover:bg-[#172136] text-white font-extrabold text-xs uppercase tracking-wider py-3.5 px-6 rounded-xl shadow-md transition-colors cursor-pointer flex items-center justify-center gap-2"
+                    className="w-full bg-[#111827] hover:bg-[#F97316] text-white font-extrabold text-xs uppercase tracking-wider py-3.5 px-6 rounded-xl shadow-md transition-colors cursor-pointer flex items-center justify-center gap-2"
                   >
-                    <CreditCard className="w-4 h-4 text-[#0086D6]" />
+                    <CreditCard className="w-4 h-4 text-[#F97316]" />
                     <span>Buy Now</span>
                   </button>
                 </div>
 
                 {/* Trust Highlights / CTA Section */}
-                <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 pt-4 text-center border-t border-slate-200/80 text-[11px] text-slate-600 font-semibold">
-                  <div className="flex flex-col items-center gap-1 bg-slate-50/70 p-2 rounded-xl border border-slate-200/60">
-                    <Truck className="w-4 h-4 text-[#0086D6]" />
+                <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 pt-4 text-center border-t border-brand-200/80 text-[11px] text-ink-600 font-semibold">
+                  <div className="flex flex-col items-center gap-1 bg-brand-50/70 p-2 rounded-xl border border-brand-200/60">
+                    <Truck className="w-4 h-4 text-[#F97316]" />
                     <span>Fast Shipping</span>
                   </div>
-                  <div className="flex flex-col items-center gap-1 bg-slate-50/70 p-2 rounded-xl border border-slate-200/60">
-                    <CreditCard className="w-4 h-4 text-[#0086D6]" />
+                  <div className="flex flex-col items-center gap-1 bg-brand-50/70 p-2 rounded-xl border border-brand-200/60">
+                    <CreditCard className="w-4 h-4 text-[#F97316]" />
                     <span>Secure Checkout</span>
                   </div>
-                  <div className="flex flex-col items-center gap-1 bg-slate-50/70 p-2 rounded-xl border border-slate-200/60">
-                    <RotateCcw className="w-4 h-4 text-[#0086D6]" />
+                  <div className="flex flex-col items-center gap-1 bg-brand-50/70 p-2 rounded-xl border border-brand-200/60">
+                    <RotateCcw className="w-4 h-4 text-[#F97316]" />
                     <span>Expert Support</span>
                   </div>
-                  <div className="flex flex-col items-center gap-1 bg-slate-50/70 p-2 rounded-xl border border-slate-200/60">
-                    <ShieldCheck className="w-4 h-4 text-[#0086D6]" />
+                  <div className="flex flex-col items-center gap-1 bg-brand-50/70 p-2 rounded-xl border border-brand-200/60">
+                    <ShieldCheck className="w-4 h-4 text-[#F97316]" />
                     <span>Genuine HP Products</span>
                   </div>
                 </div>
@@ -322,7 +322,7 @@ export function ProductDetails() {
           <div className="mb-14">
             
             {/* Tab Navigation Header */}
-            <div className="flex border-b border-slate-200 mb-8 overflow-x-auto scrollbar-none">
+            <div className="flex border-b border-brand-200 mb-8 overflow-x-auto scrollbar-none">
               {[
                 { id: 'description', label: 'Product Description', icon: FileText },
                 { id: 'specifications', label: 'Specifications', icon: Wrench },
@@ -337,11 +337,11 @@ export function ProductDetails() {
                     onClick={() => setActiveTab(tab.id)}
                     className={`flex items-center gap-2 px-6 py-4 text-xs sm:text-sm font-extrabold uppercase tracking-wider transition-all duration-200 border-b-2 cursor-pointer shrink-0 ${
                       isActive
-                        ? 'border-[#0086D6] text-[#0086D6] bg-transparent'
-                        : 'border-transparent text-slate-500 hover:text-slate-900'
+                        ? 'border-[#F97316] text-[#F97316] bg-transparent'
+                        : 'border-transparent text-ink-500 hover:text-[#111827]'
                     }`}
                   >
-                    <Icon className={`w-4 h-4 ${isActive ? 'text-[#0086D6]' : 'text-slate-400'}`} />
+                    <Icon className={`w-4 h-4 ${isActive ? 'text-[#F97316]' : 'text-ink-400'}`} />
                     <span>{tab.label}</span>
                   </button>
                 )
@@ -356,24 +356,24 @@ export function ProductDetails() {
                 <div className="space-y-8">
                   {/* Product Overview */}
                   <div>
-                    <h3 className="text-lg font-black text-[#003B71] uppercase tracking-tight mb-3">
+                    <h3 className="text-lg font-black text-[#111827] uppercase tracking-tight mb-3">
                       PRODUCT OVERVIEW
                     </h3>
-                    <div className="text-xs sm:text-sm text-slate-600 leading-relaxed font-medium whitespace-pre-line space-y-3">
+                    <div className="text-xs sm:text-sm text-ink-600 leading-relaxed font-medium whitespace-pre-line space-y-3">
                       {product.longDescription || product.overview || `${product.name} is engineered for exceptional reliability, sharp print output, and seamless connectivity.`}
                     </div>
                   </div>
 
                   {/* Key Features Bullet List */}
                   <div>
-                    <h3 className="text-sm font-extrabold text-[#003B71] uppercase tracking-wide mb-4">
+                    <h3 className="text-sm font-extrabold text-[#111827] uppercase tracking-wide mb-4">
                       KEY FEATURES
                     </h3>
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                       {featureList.map((feat, idx) => (
-                        <div key={idx} className="flex items-start gap-2.5 bg-white p-4 rounded-xl border border-slate-200/80 shadow-xs">
-                          <Check className="w-4 h-4 text-[#0086D6] shrink-0 mt-0.5" />
-                          <span className="text-xs text-slate-700 font-medium">{feat}</span>
+                        <div key={idx} className="flex items-start gap-2.5 bg-white p-4 rounded-xl border border-brand-200/80 shadow-xs">
+                          <Check className="w-4 h-4 text-[#F97316] shrink-0 mt-0.5" />
+                          <span className="text-xs text-ink-700 font-medium">{feat}</span>
                         </div>
                       ))}
                     </div>
@@ -381,13 +381,13 @@ export function ProductDetails() {
 
                   {/* What's Included */}
                   <div>
-                    <h3 className="text-sm font-extrabold text-[#003B71] uppercase tracking-wide mb-4">
+                    <h3 className="text-sm font-extrabold text-[#111827] uppercase tracking-wide mb-4">
                       WHAT'S INCLUDED
                     </h3>
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
                       {whatsIncluded.map((item, idx) => (
-                        <div key={idx} className="flex items-center gap-3 bg-white p-3.5 rounded-xl border border-slate-200/80 shadow-xs text-xs font-extrabold text-slate-800">
-                          <Package className="w-4 h-4 text-[#0086D6] shrink-0" />
+                        <div key={idx} className="flex items-center gap-3 bg-white p-3.5 rounded-xl border border-brand-200/80 shadow-xs text-xs font-extrabold text-[#111827]">
+                          <Package className="w-4 h-4 text-[#F97316] shrink-0" />
                           <span>{item}</span>
                         </div>
                       ))}
@@ -397,14 +397,14 @@ export function ProductDetails() {
                   {/* Ideal For */}
                   {product.idealFor && product.idealFor.length > 0 && (
                     <div>
-                      <h3 className="text-sm font-extrabold text-[#003B71] uppercase tracking-wide mb-4">
+                      <h3 className="text-sm font-extrabold text-[#111827] uppercase tracking-wide mb-4">
                         IDEAL FOR
                       </h3>
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                         {product.idealFor.map((item, idx) => (
-                          <div key={idx} className="flex items-start gap-2.5 bg-white p-4 rounded-xl border border-slate-200/80 shadow-xs">
-                            <Check className="w-4 h-4 text-[#0086D6] shrink-0 mt-0.5" />
-                            <span className="text-xs text-slate-700 font-medium">{item}</span>
+                          <div key={idx} className="flex items-start gap-2.5 bg-white p-4 rounded-xl border border-brand-200/80 shadow-xs">
+                            <Check className="w-4 h-4 text-[#F97316] shrink-0 mt-0.5" />
+                            <span className="text-xs text-ink-700 font-medium">{item}</span>
                           </div>
                         ))}
                       </div>
@@ -414,10 +414,10 @@ export function ProductDetails() {
                   {/* Why Choose This Printer? */}
                   {(product.whyChooseThisPrinter || product.benefits) && (
                     <div>
-                      <h3 className="text-sm font-extrabold text-[#003B71] uppercase tracking-wide mb-3">
+                      <h3 className="text-sm font-extrabold text-[#111827] uppercase tracking-wide mb-3">
                         WHY CHOOSE THIS PRINTER?
                       </h3>
-                      <div className="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-xs text-xs sm:text-sm text-slate-600 leading-relaxed font-medium">
+                      <div className="bg-white p-5 rounded-2xl border border-brand-200/80 shadow-xs text-xs sm:text-sm text-ink-600 leading-relaxed font-medium">
                         {product.whyChooseThisPrinter || product.benefits}
                       </div>
                     </div>
@@ -425,21 +425,21 @@ export function ProductDetails() {
 
                   {/* Additional Information */}
                   <div>
-                    <h3 className="text-sm font-extrabold text-[#003B71] uppercase tracking-wide mb-4">
+                    <h3 className="text-sm font-extrabold text-[#111827] uppercase tracking-wide mb-4">
                       ADDITIONAL INFORMATION
                     </h3>
                     <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
-                      <div className="bg-white p-4 rounded-xl border border-slate-200/80 shadow-xs">
-                        <span className="text-slate-400 font-bold uppercase text-[10px] block mb-1">System Compatibility</span>
-                        <span className="font-extrabold text-slate-800">{product.compatibility || 'Compatible with Windows 11/10, macOS 12+, iOS, Android, & HP Smart App'}</span>
+                      <div className="bg-white p-4 rounded-xl border border-brand-200/80 shadow-xs">
+                        <span className="text-ink-400 font-bold uppercase text-[10px] block mb-1">System Compatibility</span>
+                        <span className="font-extrabold text-[#111827]">{product.compatibility || 'Compatible with Windows 11/10, macOS 12+, iOS, Android, & HP Smart App'}</span>
                       </div>
-                      <div className="bg-white p-4 rounded-xl border border-slate-200/80 shadow-xs">
-                        <span className="text-slate-400 font-bold uppercase text-[10px] block mb-1">Warranty Coverage</span>
-                        <span className="font-extrabold text-slate-800">{product.specs?.warranty || product.warranty || '2-Year Official HP Manufacturer Warranty'}</span>
+                      <div className="bg-white p-4 rounded-xl border border-brand-200/80 shadow-xs">
+                        <span className="text-ink-400 font-bold uppercase text-[10px] block mb-1">Warranty Coverage</span>
+                        <span className="font-extrabold text-[#111827]">{product.specs?.warranty || product.warranty || '2-Year Official HP Manufacturer Warranty'}</span>
                       </div>
-                      <div className="bg-white p-4 rounded-xl border border-slate-200/80 shadow-xs">
-                        <span className="text-slate-400 font-bold uppercase text-[10px] block mb-1">Shipping & Dispatch</span>
-                        <span className="font-extrabold text-slate-800">{product.shippingInfo || 'Dispatched within 24 business hours with door-to-door tracking'}</span>
+                      <div className="bg-white p-4 rounded-xl border border-brand-200/80 shadow-xs">
+                        <span className="text-ink-400 font-bold uppercase text-[10px] block mb-1">Shipping & Dispatch</span>
+                        <span className="font-extrabold text-[#111827]">{product.shippingInfo || 'Dispatched within 24 business hours with door-to-door tracking'}</span>
                       </div>
                     </div>
                   </div>
@@ -447,16 +447,16 @@ export function ProductDetails() {
                   {/* Frequently Asked Questions (FAQs) */}
                   {product.faqs && product.faqs.length > 0 && (
                     <div>
-                      <h3 className="text-sm font-extrabold text-[#003B71] uppercase tracking-wide mb-4">
+                      <h3 className="text-sm font-extrabold text-[#111827] uppercase tracking-wide mb-4">
                         FREQUENTLY ASKED QUESTIONS
                       </h3>
                       <div className="space-y-3">
                         {product.faqs.map((faq, idx) => (
-                          <div key={idx} className="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-xs space-y-2">
-                            <h4 className="text-xs sm:text-sm font-extrabold text-slate-900">
+                          <div key={idx} className="bg-white p-5 rounded-2xl border border-brand-200/80 shadow-xs space-y-2">
+                            <h4 className="text-xs sm:text-sm font-extrabold text-[#111827]">
                               {faq.question}
                             </h4>
-                            <p className="text-xs text-slate-600 leading-relaxed font-medium">
+                            <p className="text-xs text-ink-600 leading-relaxed font-medium">
                               {faq.answer}
                             </p>
                           </div>
@@ -470,22 +470,22 @@ export function ProductDetails() {
               {/* TAB 2: SPECIFICATIONS */}
               {activeTab === 'specifications' && (
                 <div>
-                  <h3 className="text-lg font-black text-[#003B71] uppercase tracking-tight mb-6">
+                  <h3 className="text-lg font-black text-[#111827] uppercase tracking-tight mb-6">
                     TECHNICAL SPECIFICATIONS
                   </h3>
-                  <div className="border border-slate-200 rounded-2xl overflow-hidden shadow-xs">
-                    <div className="divide-y divide-slate-200">
+                  <div className="border border-brand-200 rounded-2xl overflow-hidden shadow-xs">
+                    <div className="divide-y divide-brand-200">
                       {specsTable.map((spec, idx) => (
                         <div
                           key={idx}
                           className={`grid grid-cols-1 sm:grid-cols-12 p-4 text-xs ${
-                            idx % 2 === 0 ? 'bg-slate-50/70' : 'bg-white'
+                            idx % 2 === 0 ? 'bg-brand-50/70' : 'bg-white'
                           }`}
                         >
-                          <span className="sm:col-span-4 font-bold text-slate-500 uppercase tracking-wider text-[11px]">
+                          <span className="sm:col-span-4 font-bold text-ink-500 uppercase tracking-wider text-[11px]">
                             {spec.label}
                           </span>
-                          <span className="sm:col-span-8 font-extrabold text-slate-900 mt-1 sm:mt-0">
+                          <span className="sm:col-span-8 font-extrabold text-[#111827] mt-1 sm:mt-0">
                             {spec.value}
                           </span>
                         </div>
@@ -497,21 +497,21 @@ export function ProductDetails() {
 
               {/* TAB 3: SHIPPING & RETURNS */}
               {activeTab === 'shipping' && (
-                <div className="space-y-6 text-xs sm:text-sm text-slate-600 font-medium leading-relaxed">
-                  <div className="bg-white border border-slate-200/80 p-6 rounded-2xl shadow-xs">
-                    <h3 className="text-base font-extrabold text-[#003B71] uppercase tracking-wide mb-2 flex items-center gap-2">
-                      <Truck className="w-5 h-5 text-[#0086D6]" /> Fast U.S. Nationwide Shipping
+                <div className="space-y-6 text-xs sm:text-sm text-ink-600 font-medium leading-relaxed">
+                  <div className="bg-white border border-brand-200/80 p-6 rounded-2xl shadow-xs">
+                    <h3 className="text-base font-extrabold text-[#111827] uppercase tracking-wide mb-2 flex items-center gap-2">
+                      <Truck className="w-5 h-5 text-[#F97316]" /> Fast U.S. Nationwide Shipping
                     </h3>
-                    <p className="text-xs text-slate-600">
+                    <p className="text-xs text-ink-600">
                       {product.shippingInfo || 'Orders placed before 3:00 PM EST are processed within 24 business hours. Enjoy insured door-to-door delivery with real-time tracking updates sent directly to your email.'}
                     </p>
                   </div>
 
-                  <div className="bg-white border border-slate-200/80 p-6 rounded-2xl shadow-xs">
-                    <h3 className="text-base font-extrabold text-[#003B71] uppercase tracking-wide mb-2 flex items-center gap-2">
-                      <RotateCcw className="w-5 h-5 text-[#0086D6]" /> 30-Day Hassle-Free Return Policy
+                  <div className="bg-white border border-brand-200/80 p-6 rounded-2xl shadow-xs">
+                    <h3 className="text-base font-extrabold text-[#111827] uppercase tracking-wide mb-2 flex items-center gap-2">
+                      <RotateCcw className="w-5 h-5 text-[#F97316]" /> 30-Day Hassle-Free Return Policy
                     </h3>
-                    <p className="text-xs text-slate-600">
+                    <p className="text-xs text-ink-600">
                       We stand behind the quality of every HP product we sell. If you are not completely satisfied with your purchase, eligible unopened hardware and factory-sealed supplies can be returned within 30 days of delivery.
                     </p>
                   </div>
@@ -522,15 +522,15 @@ export function ProductDetails() {
               {activeTab === 'reviews' && (
                 <div className="space-y-6">
                   {/* Rating Header */}
-                  <div className="flex flex-col sm:flex-row items-center gap-6 bg-white p-6 rounded-2xl border border-slate-200/80 shadow-xs">
+                  <div className="flex flex-col sm:flex-row items-center gap-6 bg-white p-6 rounded-2xl border border-brand-200/80 shadow-xs">
                     <div className="text-center sm:text-left">
-                      <div className="text-4xl font-black text-slate-900">4.9</div>
-                      <div className="flex items-center justify-center sm:justify-start gap-1 text-amber-400 my-1">
+                      <div className="text-4xl font-black text-[#111827]">4.9</div>
+                      <div className="flex items-center justify-center sm:justify-start gap-1 text-[#FFB020] my-1">
                         {[...Array(5)].map((_, i) => (
                           <Star key={i} className="w-4 h-4 fill-current" />
                         ))}
                       </div>
-                      <div className="text-xs text-slate-500 font-bold">Based on {product.reviewCount || 240} Verified Customer Reviews</div>
+                      <div className="text-xs text-ink-500 font-bold">Based on {product.reviewCount || 240} Verified Customer Reviews</div>
                     </div>
                   </div>
 
@@ -556,20 +556,20 @@ export function ProductDetails() {
                         comment: 'PRINTER GUIDES HUB delivered exactly as promised. Sealed factory hardware with complete warranty documentation.'
                       }
                     ].map((rev, idx) => (
-                      <div key={idx} className="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-xs space-y-2">
+                      <div key={idx} className="bg-white p-5 rounded-2xl border border-brand-200/80 shadow-xs space-y-2">
                         <div className="flex items-center justify-between">
                           <div className="flex items-center gap-2">
-                            <span className="font-extrabold text-slate-900 text-xs">{rev.name}</span>
+                            <span className="font-extrabold text-[#111827] text-xs">{rev.name}</span>
                             <span className="text-[10px] bg-emerald-50 text-emerald-700 border border-emerald-200 px-2 py-0.5 rounded font-extrabold">Verified Buyer</span>
                           </div>
-                          <span className="text-[11px] text-slate-400">{rev.date}</span>
+                          <span className="text-[11px] text-ink-400">{rev.date}</span>
                         </div>
-                        <div className="flex items-center gap-1 text-amber-400">
+                        <div className="flex items-center gap-1 text-[#FFB020]">
                           {[...Array(rev.rating)].map((_, i) => (
                             <Star key={i} className="w-3.5 h-3.5 fill-current" />
                           ))}
                         </div>
-                        <p className="text-xs text-slate-600 font-medium leading-relaxed">
+                        <p className="text-xs text-ink-600 font-medium leading-relaxed">
                           {rev.comment}
                         </p>
                       </div>
@@ -583,7 +583,7 @@ export function ProductDetails() {
 
           {/* Related Products Recommendation */}
           <div>
-            <h2 className="text-xl font-extrabold text-[#003B71] uppercase tracking-tight mb-6">
+            <h2 className="text-xl font-extrabold text-[#111827] uppercase tracking-tight mb-6">
               RELATED HP PRODUCTS
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">

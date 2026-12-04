@@ -155,17 +155,17 @@ export function Checkout() {
 
   if (cartItems.length === 0) {
     return (
-      <div className="min-h-screen bg-[#F8FAFC] font-['Manrope',sans-serif] flex flex-col justify-between">
+      <div className="min-h-screen bg-[#F9F9FA] font-['Manrope',sans-serif] flex flex-col justify-between">
         <Navbar />
         <main className="pt-28 pb-16 px-4 sm:px-6 lg:px-8 max-w-xl mx-auto w-full text-center flex-1 flex flex-col justify-center">
-          <div className="bg-white border border-slate-200/90 rounded-3xl p-10 shadow-xl">
-            <div className="w-16 h-16 rounded-full bg-blue-50 text-[#0086D6] flex items-center justify-center mx-auto mb-4">
+          <div className="bg-white border border-brand-200/90 rounded-3xl p-10 shadow-xl">
+            <div className="w-16 h-16 rounded-full bg-brand-50 text-[#F97316] flex items-center justify-center mx-auto mb-4">
               <ShoppingBag className="w-8 h-8" />
             </div>
-            <h1 className="text-2xl font-black text-[#003B71] uppercase mb-2">YOUR CART IS EMPTY</h1>
-            <p className="text-xs text-slate-500 mb-6 font-medium">Add HP printers or supplies to proceed to checkout.</p>
+            <h1 className="text-2xl font-black text-[#111827] uppercase mb-2">YOUR CART IS EMPTY</h1>
+            <p className="text-xs text-ink-500 mb-6 font-medium">Add HP printers or supplies to proceed to checkout.</p>
             <Link to="/shop">
-              <button className="bg-[#0086D6] hover:bg-[#003B71] text-white font-extrabold text-xs uppercase px-8 py-3.5 rounded-xl shadow-md cursor-pointer">
+              <button className="bg-[#F97316] hover:bg-[#111827] text-white font-extrabold text-xs uppercase px-8 py-3.5 rounded-xl shadow-md cursor-pointer">
                 Browse Shop
               </button>
             </Link>
@@ -177,18 +177,18 @@ export function Checkout() {
   }
 
   return (
-    <div className="min-h-screen bg-[#F8FAFC] font-['Manrope',sans-serif] flex flex-col justify-between">
+    <div className="min-h-screen bg-[#F9F9FA] font-['Manrope',sans-serif] flex flex-col justify-between">
       <Navbar />
 
       <main className="pt-28 pb-16 max-w-[1536px] 2xl:max-w-[1600px] mx-auto px-4 sm:px-6 md:px-8 xl:px-12 2xl:px-16 w-full flex-1">
         
         {/* Page Header */}
         <div className="mb-8">
-          <span className="text-xs font-extrabold text-[#0086D6] uppercase tracking-widest bg-blue-50 border border-blue-100 px-3.5 py-1.5 rounded-full inline-block mb-3">
+          <span className="text-xs font-extrabold text-[#F97316] uppercase tracking-widest bg-brand-50 border border-brand-100 px-3.5 py-1.5 rounded-full inline-block mb-3">
             SECURE CHECKOUT
           </span>
-          <h1 className="text-3xl sm:text-4xl font-black text-[#003B71] uppercase tracking-tight">
-            FINAL ORDER <span className="text-[#0086D6]">CHECKOUT</span>
+          <h1 className="text-3xl sm:text-4xl font-black text-[#111827] uppercase tracking-tight">
+            FINAL ORDER <span className="text-[#F97316]">CHECKOUT</span>
           </h1>
         </div>
 
@@ -202,14 +202,14 @@ export function Checkout() {
         <form onSubmit={handlePlaceOrder} className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
           
           {/* Left Column: Billing & Shipping Information */}
-          <div className="lg:col-span-7 bg-white border border-slate-200/90 rounded-3xl p-6 sm:p-8 shadow-xl shadow-slate-200/50 space-y-6">
-            <h2 className="text-lg font-black text-[#003B71] uppercase tracking-tight border-b border-slate-100 pb-3 flex items-center gap-2">
+          <div className="lg:col-span-7 bg-white border border-brand-200/90 rounded-3xl p-6 sm:p-8 shadow-xl shadow-brand-200/50 space-y-6">
+            <h2 className="text-lg font-black text-[#111827] uppercase tracking-tight border-b border-brand-100 pb-3 flex items-center gap-2">
               <span>Billing & Shipping Information</span>
             </h2>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
-                <label className="block text-xs font-extrabold uppercase text-slate-800 tracking-wider mb-1.5">
+                <label className="block text-xs font-extrabold uppercase text-[#111827] tracking-wider mb-1.5">
                   First Name <span className="text-red-500">*</span>
                 </label>
                 <input
@@ -218,12 +218,12 @@ export function Checkout() {
                   value={formData.firstName}
                   onChange={handleChange}
                   placeholder="John"
-                  className="w-full px-4 py-3 rounded-xl border border-slate-200 text-xs text-slate-900 font-medium focus:outline-none focus:border-[#0086D6] focus:ring-1 focus:ring-[#0086D6]"
+                  className="w-full px-4 py-3 rounded-xl border border-brand-200 text-xs text-[#111827] font-medium focus:outline-none focus:border-[#F97316] focus:ring-1 focus:ring-[#F97316]"
                 />
               </div>
 
               <div>
-                <label className="block text-xs font-extrabold uppercase text-slate-800 tracking-wider mb-1.5">
+                <label className="block text-xs font-extrabold uppercase text-[#111827] tracking-wider mb-1.5">
                   Last Name <span className="text-red-500">*</span>
                 </label>
                 <input
@@ -232,14 +232,14 @@ export function Checkout() {
                   value={formData.lastName}
                   onChange={handleChange}
                   placeholder="Doe"
-                  className="w-full px-4 py-3 rounded-xl border border-slate-200 text-xs text-slate-900 font-medium focus:outline-none focus:border-[#0086D6] focus:ring-1 focus:ring-[#0086D6]"
+                  className="w-full px-4 py-3 rounded-xl border border-brand-200 text-xs text-[#111827] font-medium focus:outline-none focus:border-[#F97316] focus:ring-1 focus:ring-[#F97316]"
                 />
               </div>
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
-                <label className="block text-xs font-extrabold uppercase text-slate-800 tracking-wider mb-1.5">
+                <label className="block text-xs font-extrabold uppercase text-[#111827] tracking-wider mb-1.5">
                   Email Address <span className="text-red-500">*</span>
                 </label>
                 <input
@@ -248,12 +248,12 @@ export function Checkout() {
                   value={formData.email}
                   onChange={handleChange}
                   placeholder="john.doe@example.com"
-                  className="w-full px-4 py-3 rounded-xl border border-slate-200 text-xs text-slate-900 font-medium focus:outline-none focus:border-[#0086D6] focus:ring-1 focus:ring-[#0086D6]"
+                  className="w-full px-4 py-3 rounded-xl border border-brand-200 text-xs text-[#111827] font-medium focus:outline-none focus:border-[#F97316] focus:ring-1 focus:ring-[#F97316]"
                 />
               </div>
 
               <div>
-                <label className="block text-xs font-extrabold uppercase text-slate-800 tracking-wider mb-1.5">
+                <label className="block text-xs font-extrabold uppercase text-[#111827] tracking-wider mb-1.5">
                   Phone Number <span className="text-red-500">*</span>
                 </label>
                 <input
@@ -262,14 +262,14 @@ export function Checkout() {
                   value={formData.phone}
                   onChange={handleChange}
                   placeholder="+1 (555) 000-0000"
-                  className="w-full px-4 py-3 rounded-xl border border-slate-200 text-xs text-slate-900 font-medium focus:outline-none focus:border-[#0086D6] focus:ring-1 focus:ring-[#0086D6]"
+                  className="w-full px-4 py-3 rounded-xl border border-brand-200 text-xs text-[#111827] font-medium focus:outline-none focus:border-[#F97316] focus:ring-1 focus:ring-[#F97316]"
                 />
               </div>
             </div>
 
             <div>
-              <label className="block text-xs font-extrabold uppercase text-slate-800 tracking-wider mb-1.5">
-                Company Name <span className="text-slate-400 font-normal">(Optional)</span>
+              <label className="block text-xs font-extrabold uppercase text-[#111827] tracking-wider mb-1.5">
+                Company Name <span className="text-ink-400 font-normal">(Optional)</span>
               </label>
               <input
                 type="text"
@@ -277,12 +277,12 @@ export function Checkout() {
                 value={formData.company}
                 onChange={handleChange}
                 placeholder="Acme Corp"
-                className="w-full px-4 py-3 rounded-xl border border-slate-200 text-xs text-slate-900 font-medium focus:outline-none focus:border-[#0086D6] focus:ring-1 focus:ring-[#0086D6]"
+                className="w-full px-4 py-3 rounded-xl border border-brand-200 text-xs text-[#111827] font-medium focus:outline-none focus:border-[#F97316] focus:ring-1 focus:ring-[#F97316]"
               />
             </div>
 
             <div>
-              <label className="block text-xs font-extrabold uppercase text-slate-800 tracking-wider mb-1.5">
+              <label className="block text-xs font-extrabold uppercase text-[#111827] tracking-wider mb-1.5">
                 Street Address <span className="text-red-500">*</span>
               </label>
               <input
@@ -291,13 +291,13 @@ export function Checkout() {
                 value={formData.address}
                 onChange={handleChange}
                 placeholder="123 Main Street"
-                className="w-full px-4 py-3 rounded-xl border border-slate-200 text-xs text-slate-900 font-medium focus:outline-none focus:border-[#0086D6] focus:ring-1 focus:ring-[#0086D6]"
+                className="w-full px-4 py-3 rounded-xl border border-brand-200 text-xs text-[#111827] font-medium focus:outline-none focus:border-[#F97316] focus:ring-1 focus:ring-[#F97316]"
               />
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
               <div>
-                <label className="block text-xs font-extrabold uppercase text-slate-800 tracking-wider mb-1.5">
+                <label className="block text-xs font-extrabold uppercase text-[#111827] tracking-wider mb-1.5">
                   City <span className="text-red-500">*</span>
                 </label>
                 <input
@@ -306,12 +306,12 @@ export function Checkout() {
                   value={formData.city}
                   onChange={handleChange}
                   placeholder="New York"
-                  className="w-full px-4 py-3 rounded-xl border border-slate-200 text-xs text-slate-900 font-medium focus:outline-none focus:border-[#0086D6] focus:ring-1 focus:ring-[#0086D6]"
+                  className="w-full px-4 py-3 rounded-xl border border-brand-200 text-xs text-[#111827] font-medium focus:outline-none focus:border-[#F97316] focus:ring-1 focus:ring-[#F97316]"
                 />
               </div>
 
               <div>
-                <label className="block text-xs font-extrabold uppercase text-slate-800 tracking-wider mb-1.5">
+                <label className="block text-xs font-extrabold uppercase text-[#111827] tracking-wider mb-1.5">
                   State / Region <span className="text-red-500">*</span>
                 </label>
                 <input
@@ -320,12 +320,12 @@ export function Checkout() {
                   value={formData.state}
                   onChange={handleChange}
                   placeholder="NY"
-                  className="w-full px-4 py-3 rounded-xl border border-slate-200 text-xs text-slate-900 font-medium focus:outline-none focus:border-[#0086D6] focus:ring-1 focus:ring-[#0086D6]"
+                  className="w-full px-4 py-3 rounded-xl border border-brand-200 text-xs text-[#111827] font-medium focus:outline-none focus:border-[#F97316] focus:ring-1 focus:ring-[#F97316]"
                 />
               </div>
 
               <div>
-                <label className="block text-xs font-extrabold uppercase text-slate-800 tracking-wider mb-1.5">
+                <label className="block text-xs font-extrabold uppercase text-[#111827] tracking-wider mb-1.5">
                   ZIP Code <span className="text-red-500">*</span>
                 </label>
                 <input
@@ -334,14 +334,14 @@ export function Checkout() {
                   value={formData.zip}
                   onChange={handleChange}
                   placeholder="10001"
-                  className="w-full px-4 py-3 rounded-xl border border-slate-200 text-xs text-slate-900 font-medium focus:outline-none focus:border-[#0086D6] focus:ring-1 focus:ring-[#0086D6]"
+                  className="w-full px-4 py-3 rounded-xl border border-brand-200 text-xs text-[#111827] font-medium focus:outline-none focus:border-[#F97316] focus:ring-1 focus:ring-[#F97316]"
                 />
               </div>
             </div>
 
             <div>
-              <label className="block text-xs font-extrabold uppercase text-slate-800 tracking-wider mb-1.5">
-                Order Notes <span className="text-slate-400 font-normal">(Optional)</span>
+              <label className="block text-xs font-extrabold uppercase text-[#111827] tracking-wider mb-1.5">
+                Order Notes <span className="text-ink-400 font-normal">(Optional)</span>
               </label>
               <textarea
                 name="notes"
@@ -349,28 +349,28 @@ export function Checkout() {
                 value={formData.notes}
                 onChange={handleChange}
                 placeholder="Special delivery instructions or gate code..."
-                className="w-full px-4 py-3 rounded-xl border border-slate-200 text-xs text-slate-900 font-medium focus:outline-none focus:border-[#0086D6] focus:ring-1 focus:ring-[#0086D6]"
+                className="w-full px-4 py-3 rounded-xl border border-brand-200 text-xs text-[#111827] font-medium focus:outline-none focus:border-[#F97316] focus:ring-1 focus:ring-[#F97316]"
               />
             </div>
           </div>
 
           {/* Right Column: Order Summary & Payment Selection */}
           <div className="lg:col-span-5 space-y-6">
-            <div className="bg-white border border-slate-200/90 rounded-3xl p-6 sm:p-8 shadow-xl shadow-slate-200/50 space-y-6">
-              <h2 className="text-lg font-black text-[#003B71] uppercase tracking-tight border-b border-slate-100 pb-3">
+            <div className="bg-white border border-brand-200/90 rounded-3xl p-6 sm:p-8 shadow-xl shadow-brand-200/50 space-y-6">
+              <h2 className="text-lg font-black text-[#111827] uppercase tracking-tight border-b border-brand-100 pb-3">
                 Order Summary ({cartItems.length} items)
               </h2>
 
               {/* Items breakdown */}
               <div className="max-h-64 overflow-y-auto space-y-3 pr-1">
                 {cartItems.map((item) => (
-                  <div key={item.id} className="flex items-center justify-between gap-3 p-2 bg-slate-50 rounded-xl border border-slate-100">
-                    <img src={item.image} alt={item.name} className="w-12 h-12 object-contain bg-white rounded-lg p-1 border border-slate-200 shrink-0" />
+                  <div key={item.id} className="flex items-center justify-between gap-3 p-2 bg-brand-50 rounded-xl border border-brand-100">
+                    <img src={item.image} alt={item.name} className="w-12 h-12 object-contain bg-white rounded-lg p-1 border border-brand-200 shrink-0" />
                     <div className="flex-1 min-w-0">
-                      <h4 className="text-xs font-bold text-slate-900 truncate">{item.name}</h4>
-                      <p className="text-[11px] text-slate-500 font-medium">Qty: {item.quantity} × ${item.price.toFixed(2)}</p>
+                      <h4 className="text-xs font-bold text-[#111827] truncate">{item.name}</h4>
+                      <p className="text-[11px] text-ink-500 font-medium">Qty: {item.quantity} × ${item.price.toFixed(2)}</p>
                     </div>
-                    <span className="text-xs font-extrabold text-slate-900 shrink-0">
+                    <span className="text-xs font-extrabold text-[#111827] shrink-0">
                       ${(item.price * item.quantity).toFixed(2)}
                     </span>
                   </div>
@@ -378,32 +378,32 @@ export function Checkout() {
               </div>
 
               {/* Totals */}
-              <div className="space-y-2 pt-4 border-t border-slate-100 text-xs">
-                <div className="flex justify-between text-slate-600">
+              <div className="space-y-2 pt-4 border-t border-brand-100 text-xs">
+                <div className="flex justify-between text-ink-600">
                   <span>Subtotal:</span>
-                  <span className="font-extrabold text-slate-900">${subtotal.toFixed(2)}</span>
+                  <span className="font-extrabold text-[#111827]">${subtotal.toFixed(2)}</span>
                 </div>
-                <div className="flex justify-between text-slate-600">
+                <div className="flex justify-between text-ink-600">
                   <span>Tracked Express Shipping:</span>
                   <span className="font-extrabold text-emerald-600">FREE</span>
                 </div>
-                <div className="flex justify-between text-slate-600">
+                <div className="flex justify-between text-ink-600">
                   <span>Sales Tax:</span>
-                  <span className="font-extrabold text-slate-900">$0.00</span>
+                  <span className="font-extrabold text-[#111827]">$0.00</span>
                 </div>
-                <div className="flex justify-between text-slate-900 text-base font-black pt-3 border-t border-slate-200">
+                <div className="flex justify-between text-[#111827] text-base font-black pt-3 border-t border-brand-200">
                   <span>Grand Total:</span>
-                  <span className="text-[#0086D6]">${subtotal.toFixed(2)}</span>
+                  <span className="text-[#F97316]">${subtotal.toFixed(2)}</span>
                 </div>
               </div>
 
               {/* Payment Method */}
-              <div className="pt-4 border-t border-slate-100 space-y-3">
-                <label className="block text-xs font-extrabold uppercase text-slate-800 tracking-wider">
+              <div className="pt-4 border-t border-brand-100 space-y-3">
+                <label className="block text-xs font-extrabold uppercase text-[#111827] tracking-wider">
                   Payment Method
                 </label>
 
-                <div className="p-4 rounded-2xl border-2 bg-blue-50/80 border-[#0086D6]">
+                <div className="p-4 rounded-2xl border-2 bg-brand-50/80 border-[#F97316]">
                   <div className="flex items-center justify-between">
                     <div className="flex items-center gap-3">
                       <input
@@ -411,14 +411,14 @@ export function Checkout() {
                         name="paymentMethod"
                         checked={true}
                         readOnly
-                        className="w-4 h-4 text-[#0086D6]"
+                        className="w-4 h-4 text-[#F97316]"
                       />
                       <div>
-                        <p className="text-xs font-extrabold text-slate-900 uppercase">Pay on Delivery (POD)</p>
-                        <p className="text-[11px] text-slate-600 font-medium">Pay cash or card upon doorstep delivery</p>
+                        <p className="text-xs font-extrabold text-[#111827] uppercase">Pay on Delivery (POD)</p>
+                        <p className="text-[11px] text-ink-600 font-medium">Pay cash or card upon doorstep delivery</p>
                       </div>
                     </div>
-                    <Truck className="w-5 h-5 text-[#0086D6]" />
+                    <Truck className="w-5 h-5 text-[#F97316]" />
                   </div>
                 </div>
               </div>
@@ -427,7 +427,7 @@ export function Checkout() {
               <button
                 type="submit"
                 disabled={isProcessing}
-                className="w-full bg-[#0086D6] hover:bg-[#003B71] disabled:bg-slate-400 disabled:cursor-not-allowed text-white font-extrabold text-xs uppercase tracking-wider py-4 rounded-xl shadow-lg shadow-[#0086D6]/25 transition-all cursor-pointer flex items-center justify-center gap-2 active:scale-[0.98]"
+                className="w-full bg-[#F97316] hover:bg-[#111827] disabled:bg-ink-400 disabled:cursor-not-allowed text-white font-extrabold text-xs uppercase tracking-wider py-4 rounded-xl shadow-lg shadow-[#F97316]/25 transition-all cursor-pointer flex items-center justify-center gap-2 active:scale-[0.98]"
               >
                 {isProcessing ? (
                   <>
@@ -442,7 +442,7 @@ export function Checkout() {
                 )}
               </button>
 
-              <div className="flex items-center justify-center gap-2 text-[11px] text-slate-500 font-semibold pt-1">
+              <div className="flex items-center justify-center gap-2 text-[11px] text-ink-500 font-semibold pt-1">
                 <ShieldCheck className="w-4 h-4 text-emerald-600" />
                 <span>100% Guaranteed Official HP Products</span>
               </div>

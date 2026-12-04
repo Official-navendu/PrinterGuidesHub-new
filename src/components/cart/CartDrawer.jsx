@@ -24,7 +24,7 @@ export function CartDrawer() {
     <div className="fixed inset-0 z-50 overflow-hidden font-['Manrope',sans-serif]">
       {/* Backdrop */}
       <div
-        className="fixed inset-0 bg-slate-900/60 backdrop-blur-xs transition-opacity animate-in fade-in duration-200"
+        className="fixed inset-0 bg-[#111827]/60 backdrop-blur-xs transition-opacity animate-in fade-in duration-200"
         onClick={() => setIsCartOpen(false)}
       />
 
@@ -32,16 +32,16 @@ export function CartDrawer() {
         <div className="w-screen max-w-md bg-white shadow-2xl flex flex-col animate-in slide-in-from-right duration-300">
           
           {/* Drawer Header */}
-          <div className="p-5 border-b border-slate-100 flex items-center justify-between bg-slate-50/50">
+          <div className="p-5 border-b border-brand-100 flex items-center justify-between bg-brand-50/50">
             <div className="flex items-center gap-2">
-              <ShoppingBag className="w-5 h-5 text-[#0086D6]" />
-              <h3 className="font-extrabold text-[#003B71] text-base uppercase tracking-wide">
+              <ShoppingBag className="w-5 h-5 text-[#F97316]" />
+              <h3 className="font-extrabold text-[#111827] text-base uppercase tracking-wide">
                 Your Shopping Cart ({cartItems.length})
               </h3>
             </div>
             <button
               onClick={() => setIsCartOpen(false)}
-              className="p-1.5 text-slate-400 hover:text-slate-700 hover:bg-slate-200/60 rounded-full transition-colors cursor-pointer"
+              className="p-1.5 text-ink-400 hover:text-ink-700 hover:bg-brand-200/60 rounded-full transition-colors cursor-pointer"
               aria-label="Close cart"
             >
               <X className="w-5 h-5" />
@@ -54,40 +54,40 @@ export function CartDrawer() {
               cartItems.map((item) => (
                 <div
                   key={item.id}
-                  className="flex gap-4 p-3 bg-slate-50/80 rounded-xl border border-slate-200/80 items-center justify-between"
+                  className="flex gap-4 p-3 bg-brand-50/80 rounded-xl border border-brand-200/80 items-center justify-between"
                 >
                   <img
                     src={item.image}
                     alt={item.name}
-                    className="w-16 h-16 object-contain bg-white rounded-lg p-1.5 border border-slate-200/60 shrink-0"
+                    className="w-16 h-16 object-contain bg-white rounded-lg p-1.5 border border-brand-200/60 shrink-0"
                   />
                   <div className="flex-1 min-w-0">
-                    <h4 className="font-bold text-slate-900 text-xs truncate">
+                    <h4 className="font-bold text-[#111827] text-xs truncate">
                       {item.name}
                     </h4>
-                    <p className="text-[11px] text-slate-500 truncate mb-1.5">
+                    <p className="text-[11px] text-ink-500 truncate mb-1.5">
                       {item.subtitle}
                     </p>
                     <div className="flex items-center justify-between">
-                      <span className="font-extrabold text-slate-900 text-xs">
+                      <span className="font-extrabold text-[#111827] text-xs">
                         ${(item.price * item.quantity).toFixed(2)}
                       </span>
 
                       {/* Quantity Selector */}
-                      <div className="flex items-center border border-slate-200 rounded-lg bg-white overflow-hidden">
+                      <div className="flex items-center border border-brand-200 rounded-lg bg-white overflow-hidden">
                         <button
                           onClick={() => updateQuantity(item.id, -1)}
-                          className="px-2 py-1 text-slate-600 hover:bg-slate-100 transition-colors cursor-pointer"
+                          className="px-2 py-1 text-ink-600 hover:bg-brand-100 transition-colors cursor-pointer"
                           aria-label="Decrease quantity"
                         >
                           <Minus className="w-3 h-3" />
                         </button>
-                        <span className="px-2.5 text-xs font-bold text-slate-900">
+                        <span className="px-2.5 text-xs font-bold text-[#111827]">
                           {item.quantity}
                         </span>
                         <button
                           onClick={() => updateQuantity(item.id, 1)}
-                          className="px-2 py-1 text-slate-600 hover:bg-slate-100 transition-colors cursor-pointer"
+                          className="px-2 py-1 text-ink-600 hover:bg-brand-100 transition-colors cursor-pointer"
                           aria-label="Increase quantity"
                         >
                           <Plus className="w-3 h-3" />
@@ -99,7 +99,7 @@ export function CartDrawer() {
                   {/* Remove Button */}
                   <button
                     onClick={() => removeFromCart(item.id)}
-                    className="p-1.5 text-slate-400 hover:text-red-600 transition-colors self-start cursor-pointer"
+                    className="p-1.5 text-ink-400 hover:text-red-600 transition-colors self-start cursor-pointer"
                     aria-label="Remove item"
                   >
                     <Trash2 className="w-4 h-4" />
@@ -108,11 +108,11 @@ export function CartDrawer() {
               ))
             ) : (
               <div className="h-full flex flex-col items-center justify-center text-center py-12">
-                <div className="w-16 h-16 rounded-full bg-blue-50 flex items-center justify-center text-[#0086D6] mb-4">
+                <div className="w-16 h-16 rounded-full bg-brand-50 flex items-center justify-center text-[#F97316] mb-4">
                   <ShoppingBag className="w-8 h-8" />
                 </div>
-                <h4 className="font-extrabold text-slate-900 text-base mb-1">Your cart is empty</h4>
-                <p className="text-xs text-slate-500 mb-6 max-w-xs">
+                <h4 className="font-extrabold text-[#111827] text-base mb-1">Your cart is empty</h4>
+                <p className="text-xs text-ink-500 mb-6 max-w-xs">
                   Looks like you haven't added any printers or supplies to your cart yet.
                 </p>
                 <Link to="/shop" onClick={() => setIsCartOpen(false)}>
@@ -126,15 +126,15 @@ export function CartDrawer() {
 
           {/* Drawer Footer */}
           {cartItems.length > 0 && (
-            <div className="p-5 border-t border-slate-200 bg-white space-y-4 shadow-lg">
+            <div className="p-5 border-t border-brand-200 bg-white space-y-4 shadow-lg">
               <div className="space-y-1.5 text-xs">
-                <div className="flex justify-between text-slate-600">
+                <div className="flex justify-between text-ink-600">
                   <span>Shipping:</span>
                   <span className="font-semibold text-emerald-600">FREE</span>
                 </div>
-                <div className="flex justify-between text-slate-900 text-sm font-extrabold pt-2 border-t border-slate-100">
+                <div className="flex justify-between text-[#111827] text-sm font-extrabold pt-2 border-t border-brand-100">
                   <span>Subtotal:</span>
-                  <span className="text-[#0086D6] text-base">${subtotal.toFixed(2)}</span>
+                  <span className="text-[#F97316] text-base">${subtotal.toFixed(2)}</span>
                 </div>
               </div>
 

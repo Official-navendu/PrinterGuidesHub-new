@@ -40,12 +40,12 @@ export function ContactUs() {
   ]
 
   return (
-    <div className="min-h-screen bg-[#F8FAFC] text-slate-800 flex flex-col font-['Manrope',sans-serif] selection:bg-[#0086D6] selection:text-white">
+    <div className="min-h-screen bg-[#F9F9FA] text-[#111827] flex flex-col font-['Manrope',sans-serif] selection:bg-[#F97316] selection:text-white">
       <Navbar />
 
       <main className="flex-grow pt-[76px] sm:pt-[82px] md:pt-[88px] lg:pt-[92px] pb-16">
         {/* Top Banner Image (Flush with Header, Full Image Visible, Zero Cropping, Widescreen Container Capping) */}
-        <div className="w-full bg-[#EFF6FC] m-0 p-0">
+        <div className="w-full bg-[#F9F9FA] m-0 p-0">
           <div className="max-w-[1280px] lg:max-w-[1400px] xl:max-w-[1536px] mx-auto">
             <img
               src="/images/contact.png"
@@ -58,20 +58,20 @@ export function ContactUs() {
 
         {/* Unified Subpage Hero Banner */}
         <div
-          className="relative bg-cover bg-center sm:bg-fixed border-b border-[#2A3855] text-white py-14 px-4 sm:px-6 lg:px-8 mb-12 shadow-lg text-center overflow-hidden"
+          className="relative bg-cover bg-center sm:bg-fixed border-b border-[#F97316]/30 text-white py-14 px-4 sm:px-6 lg:px-8 mb-12 shadow-lg text-center overflow-hidden"
           style={{ backgroundImage: `url('/images/hero/hero-contact.jpg')` }}
         >
           {/* Overlay Gradient to maintain exact brand theme & 100% text legibility */}
-          <div className="absolute inset-0 bg-gradient-to-r from-[#003B71]/90 via-[#172136]/85 to-[#003B71]/90 backdrop-blur-xs pointer-events-none" />
+          <div className="absolute inset-0 bg-[#111827]/90 backdrop-blur-xs pointer-events-none" />
 
           <div className="max-w-[1536px] 2xl:max-w-[1600px] mx-auto relative z-10">
-            <span className="text-xs font-extrabold uppercase tracking-widest text-[#0086D6] bg-[#0086D6]/10 border border-[#0086D6]/20 px-3.5 py-1.5 rounded-full inline-block mb-3">
+            <span className="text-xs font-extrabold uppercase tracking-widest text-[#F97316] bg-[#F97316]/10 border border-[#F97316]/20 px-3.5 py-1.5 rounded-full inline-block mb-3">
               GET IN TOUCH
             </span>
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black uppercase tracking-tight text-white mb-3">
-              CONTACT OUR <span className="text-[#0086D6]">SPECIALISTS</span>
+              CONTACT OUR <span className="text-[#F97316]">SPECIALISTS</span>
             </h1>
-            <p className="text-xs sm:text-sm text-slate-300 font-medium max-w-xl mx-auto">
+            <p className="text-xs sm:text-sm text-brand-200 font-medium max-w-xl mx-auto">
               Have questions about printer models, bulk supplies, or order status? Send us a message and our team will get back to you promptly.
             </p>
           </div>
@@ -82,54 +82,54 @@ export function ContactUs() {
             
             {/* Contact Details Left */}
             <div className="lg:col-span-5 space-y-6">
-              <div className="bg-white rounded-3xl p-8 border border-slate-200/80 shadow-xs space-y-6">
-                <h3 className="text-lg font-extrabold text-[#003B71] uppercase tracking-tight border-b border-slate-100 pb-4">
+              <div className="bg-white rounded-3xl p-8 border border-brand-200/80 shadow-xs space-y-6">
+                <h3 className="text-lg font-extrabold text-[#111827] uppercase tracking-tight border-b border-brand-100 pb-4">
                   Direct Contact Info
                 </h3>
 
                 <div className="flex items-start gap-4">
-                  <div className="w-10 h-10 rounded-xl bg-blue-50 text-[#0086D6] flex items-center justify-center shrink-0">
+                  <div className="w-10 h-10 rounded-xl bg-brand-50 text-[#F97316] flex items-center justify-center shrink-0">
                     <Mail className="w-5 h-5" />
                   </div>
                   <div>
-                    <h4 className="text-xs font-extrabold text-slate-900 uppercase">Website</h4>
-                    <a href="https://printerguideshub.com" target="_blank" rel="noopener noreferrer" className="text-xs text-[#0086D6] hover:underline font-medium mt-0.5 inline-block">
+                    <h4 className="text-xs font-extrabold text-[#111827] uppercase">Website</h4>
+                    <a href="https://printerguideshub.com" target="_blank" rel="noopener noreferrer" className="text-xs text-[#F97316] hover:underline font-medium mt-0.5 inline-block">
                       printerguideshub.com
                     </a>
                   </div>
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <div className="w-10 h-10 rounded-xl bg-blue-50 text-[#0086D6] flex items-center justify-center shrink-0">
+                  <div className="w-10 h-10 rounded-xl bg-brand-50 text-[#F97316] flex items-center justify-center shrink-0">
                     <Phone className="w-5 h-5" />
                   </div>
                   <div>
-                    <h4 className="text-xs font-extrabold text-slate-900 uppercase">Call Us</h4>
-                    <a href="tel:+12137565298" className="text-xs text-slate-600 font-medium mt-0.5 block hover:text-[#0086D6] transition-colors">
-                      +1 213-756-5298
+                    <h4 className="text-xs font-extrabold text-[#111827] uppercase">Call Us</h4>
+                    <a href="tel:18332355889" className="text-xs text-ink-600 font-medium mt-0.5 block hover:text-[#F97316] transition-colors">
+                      1833-235-5889
                     </a>
                   </div>
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <div className="w-10 h-10 rounded-xl bg-blue-50 text-[#0086D6] flex items-center justify-center shrink-0">
+                  <div className="w-10 h-10 rounded-xl bg-brand-50 text-[#F97316] flex items-center justify-center shrink-0">
                     <MapPin className="w-5 h-5" />
                   </div>
                   <div>
-                    <h4 className="text-xs font-extrabold text-slate-900 uppercase">Corporate HQ</h4>
-                    <p className="text-xs text-slate-600 font-medium mt-0.5">8787 Shenandoah Park Dr, Apt 826</p>
-                    <p className="text-xs text-slate-600 font-medium">Shenandoah, TX</p>
+                    <h4 className="text-xs font-extrabold text-[#111827] uppercase">Corporate HQ</h4>
+                    <p className="text-xs text-ink-600 font-medium mt-0.5">32850 Mesa Dr</p>
+                    <p className="text-xs text-ink-600 font-medium">Lake Elsinore, CA 92530</p>
                   </div>
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <div className="w-10 h-10 rounded-xl bg-blue-50 text-[#0086D6] flex items-center justify-center shrink-0">
+                  <div className="w-10 h-10 rounded-xl bg-brand-50 text-[#F97316] flex items-center justify-center shrink-0">
                     <Clock className="w-5 h-5" />
                   </div>
                   <div>
-                    <h4 className="text-xs font-extrabold text-slate-900 uppercase">Business Hours</h4>
-                    <p className="text-xs text-slate-600 font-medium mt-0.5">Monday – Friday: 8:00 AM – 6:00 PM CST</p>
-                    <p className="text-xs text-slate-600 font-medium">Saturday: 9:00 AM – 2:00 PM CST</p>
+                    <h4 className="text-xs font-extrabold text-[#111827] uppercase">Business Hours</h4>
+                    <p className="text-xs text-ink-600 font-medium mt-0.5">Monday – Friday: 8:00 AM – 6:00 PM CST</p>
+                    <p className="text-xs text-ink-600 font-medium">Saturday: 9:00 AM – 2:00 PM CST</p>
                   </div>
                 </div>
               </div>
@@ -137,11 +137,11 @@ export function ContactUs() {
 
             {/* Contact Form Right */}
             <div className="lg:col-span-7">
-              <div className="bg-white rounded-3xl p-8 sm:p-10 border border-slate-200/80 shadow-xs">
-                <h3 className="text-xl font-extrabold text-[#003B71] uppercase tracking-tight mb-2">
+              <div className="bg-white rounded-3xl p-8 sm:p-10 border border-brand-200/80 shadow-xs">
+                <h3 className="text-xl font-extrabold text-[#111827] uppercase tracking-tight mb-2">
                   Send Us a Message
                 </h3>
-                <p className="text-xs text-slate-500 mb-6 font-medium">
+                <p className="text-xs text-ink-500 mb-6 font-medium">
                   Fill out the form below and a representative will get back to you within 24 hours.
                 </p>
 
@@ -154,49 +154,49 @@ export function ContactUs() {
                   <form onSubmit={handleSubmit} className="space-y-4">
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                       <div>
-                        <label className="block text-xs font-bold text-slate-700 uppercase mb-1">Full Name *</label>
+                        <label className="block text-xs font-bold text-ink-700 uppercase mb-1">Full Name *</label>
                         <input
                           type="text"
                           required
                           value={formData.name}
                           onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                           placeholder="John Doe"
-                          className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-2.5 text-xs text-slate-800 placeholder-slate-400 focus:outline-none focus:border-[#0086D6]"
+                          className="w-full bg-brand-50 border border-brand-200 rounded-xl px-4 py-2.5 text-xs text-[#111827] placeholder-ink-400 focus:outline-none focus:border-[#F97316]"
                         />
                       </div>
                       <div>
-                        <label className="block text-xs font-bold text-slate-700 uppercase mb-1">Email Address *</label>
+                        <label className="block text-xs font-bold text-ink-700 uppercase mb-1">Email Address *</label>
                         <input
                           type="email"
                           required
                           value={formData.email}
                           onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                           placeholder="john@example.com"
-                          className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-2.5 text-xs text-slate-800 placeholder-slate-400 focus:outline-none focus:border-[#0086D6]"
+                          className="w-full bg-brand-50 border border-brand-200 rounded-xl px-4 py-2.5 text-xs text-[#111827] placeholder-ink-400 focus:outline-none focus:border-[#F97316]"
                         />
                       </div>
                     </div>
 
                     <div>
-                      <label className="block text-xs font-bold text-slate-700 uppercase mb-1">Subject</label>
+                      <label className="block text-xs font-bold text-ink-700 uppercase mb-1">Subject</label>
                       <input
                         type="text"
                         value={formData.subject}
                         onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
                         placeholder="Inquiry regarding printer model or quote..."
-                        className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-2.5 text-xs text-slate-800 placeholder-slate-400 focus:outline-none focus:border-[#0086D6]"
+                        className="w-full bg-brand-50 border border-brand-200 rounded-xl px-4 py-2.5 text-xs text-[#111827] placeholder-ink-400 focus:outline-none focus:border-[#F97316]"
                       />
                     </div>
 
                     <div>
-                      <label className="block text-xs font-bold text-slate-700 uppercase mb-1">Message *</label>
+                      <label className="block text-xs font-bold text-ink-700 uppercase mb-1">Message *</label>
                       <textarea
                         rows={5}
                         required
                         value={formData.message}
                         onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                         placeholder="Type your message or inquiry here..."
-                        className="w-full bg-slate-50 border border-slate-200 rounded-xl p-4 text-xs text-slate-800 placeholder-slate-400 focus:outline-none focus:border-[#0086D6]"
+                        className="w-full bg-brand-50 border border-brand-200 rounded-xl p-4 text-xs text-[#111827] placeholder-ink-400 focus:outline-none focus:border-[#F97316]"
                       />
                     </div>
 
@@ -214,13 +214,13 @@ export function ContactUs() {
         {/* What Can We Help You With Section (Cleaned: Outer Container Card Removed) */}
         <div className="max-w-[1536px] 2xl:max-w-[1600px] mx-auto px-4 sm:px-6 md:px-8 xl:px-12 2xl:px-16 mt-16">
           <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-12">
-            <span className="text-xs font-extrabold text-[#0086D6] uppercase tracking-widest bg-blue-50 border border-blue-100 px-3.5 py-1.5 rounded-full inline-block mb-3">
+            <span className="text-xs font-extrabold text-[#F97316] uppercase tracking-widest bg-brand-50 border border-brand-100 px-3.5 py-1.5 rounded-full inline-block mb-3">
               CUSTOMER ASSISTANCE
             </span>
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black uppercase tracking-tight text-[#003B71] mb-3">
-              What Can We <span className="text-[#0086D6]">Help You With?</span>
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black uppercase tracking-tight text-[#111827] mb-3">
+              What Can We <span className="text-[#F97316]">Help You With?</span>
             </h2>
-            <p className="text-xs sm:text-sm text-slate-600 font-medium leading-relaxed">
+            <p className="text-xs sm:text-sm text-ink-600 font-medium leading-relaxed">
               Whether you're shopping for a printer, tracking an order, or looking for business solutions, our team is here to help.
             </p>
           </div>
@@ -232,16 +232,16 @@ export function ContactUs() {
               return (
                 <div
                   key={idx}
-                  className="bg-white border border-slate-200/90 hover:border-[#0086D6] rounded-2xl p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg shadow-xs group flex flex-col justify-between cursor-default"
+                  className="bg-white border border-brand-200/90 hover:border-[#F97316] rounded-2xl p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg shadow-xs group flex flex-col justify-between cursor-default"
                 >
                   <div>
-                    <div className="w-12 h-12 rounded-xl bg-blue-50 border border-blue-100 text-[#0086D6] flex items-center justify-center mb-5 group-hover:bg-[#0086D6] group-hover:text-white transition-colors duration-300 shrink-0">
+                    <div className="w-12 h-12 rounded-xl bg-brand-50 border border-brand-100 text-[#F97316] flex items-center justify-center mb-5 group-hover:bg-[#F97316] group-hover:text-white transition-colors duration-300 shrink-0">
                       <Icon className="w-6 h-6 stroke-[2]" />
                     </div>
-                    <h3 className="text-sm font-extrabold text-[#003B71] mb-2 uppercase tracking-wide group-hover:text-[#0086D6] transition-colors">
+                    <h3 className="text-sm font-extrabold text-[#111827] mb-2 uppercase tracking-wide group-hover:text-[#F97316] transition-colors">
                       {card.title}
                     </h3>
-                    <p className="text-xs text-slate-600 font-medium leading-relaxed">
+                    <p className="text-xs text-ink-600 font-medium leading-relaxed">
                       {card.desc}
                     </p>
                   </div>

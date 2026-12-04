@@ -20,19 +20,19 @@ export function Accordion({ items, defaultOpen = 0 }) {
             key={item.id || idx}
             className={cn(
               'border rounded-xl transition-colors duration-200 overflow-hidden',
-              isOpen ? 'border-blue-200 bg-blue-50/20' : 'border-slate-200 bg-white hover:border-slate-300'
+              isOpen ? 'border-brand-200 bg-brand-50/20' : 'border-brand-200 bg-white hover:border-brand-200'
             )}
           >
             <button
               onClick={() => toggleIndex(idx)}
-              className="w-full px-5 py-4 text-left flex items-center justify-between font-semibold text-slate-900 text-sm md:text-base gap-4 cursor-pointer focus:outline-none"
+              className="w-full px-5 py-4 text-left flex items-center justify-between font-semibold text-[#111827] text-sm md:text-base gap-4 cursor-pointer focus:outline-none"
               aria-expanded={isOpen}
             >
-              <span className={cn(isOpen && 'text-[#0086D6]')}>{item.question}</span>
+              <span className={cn(isOpen && 'text-[#F97316]')}>{item.question}</span>
               <ChevronDown
                 className={cn(
-                  'w-5 h-5 text-slate-400 shrink-0 transition-transform duration-300',
-                  isOpen && 'transform rotate-180 text-[#0086D6]'
+                  'w-5 h-5 text-ink-400 shrink-0 transition-transform duration-300',
+                  isOpen && 'transform rotate-180 text-[#F97316]'
                 )}
               />
             </button>
@@ -45,7 +45,7 @@ export function Accordion({ items, defaultOpen = 0 }) {
                   exit={{ height: 0, opacity: 0 }}
                   transition={{ duration: 0.25, ease: 'easeInOut' }}
                 >
-                  <div className="px-5 pb-4 pt-1 text-xs md:text-sm text-slate-600 leading-relaxed border-t border-blue-100/50">
+                  <div className="px-5 pb-4 pt-1 text-xs md:text-sm text-ink-600 leading-relaxed border-t border-brand-100/50">
                     {item.answer}
                   </div>
                 </motion.div>

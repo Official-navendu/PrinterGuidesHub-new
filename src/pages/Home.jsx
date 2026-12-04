@@ -15,7 +15,7 @@ import { Newsletter } from '../components/sections/Newsletter'
 
 export function Home() {
   return (
-    <div className="min-h-screen bg-[#F8FAFC] text-slate-800 flex flex-col font-['Manrope',sans-serif] overflow-x-hidden selection:bg-[#0086D6] selection:text-white">
+    <div className="min-h-screen bg-[#F9F9FA] text-[#111827] flex flex-col font-['Manrope',sans-serif] overflow-x-hidden selection:bg-[#F97316] selection:text-white">
       {/* Sticky Header Navigation */}
       <Navbar />
 

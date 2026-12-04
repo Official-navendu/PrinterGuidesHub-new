@@ -2,10 +2,10 @@
   "name": "Printer Guides Hub",
   "short_name": "Printer Guides Hub",
   "icons": [
-    { "src": "/android-chrome-192x192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "/android-chrome-512x512.png", "sizes": "512x512", "type": "image/png" }
+    { "src": "/android-chrome-192x192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/android-chrome-512x512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
   ],
-  "theme_color": "#0086D6",
+  "theme_color": "#F97316",
   "background_color": "#FFFFFF",
   "display": "standalone"
 }

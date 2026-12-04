@@ -11,12 +11,12 @@ export default {
       },
       colors: {
         primary: {
-          DEFAULT: '#0086D6',
-          hover: '#003B71',
-          dark: '#003B71',
+          DEFAULT: '#F97316',
+          hover: '#111827',
+          dark: '#111827',
         },
-        navy: '#003B71',
-        accent: '#00AEEF',
+        navy: '#111827',
+        accent: '#FFB020',
       },
     },
   },

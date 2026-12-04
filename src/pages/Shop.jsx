@@ -57,12 +57,12 @@ export function Shop() {
   }, [filteredProducts, currentPage, itemsPerPage])
 
   return (
-    <div className="min-h-screen bg-[#F8FAFC] text-slate-800 flex flex-col font-['Manrope',sans-serif] selection:bg-[#0086D6] selection:text-white">
+    <div className="min-h-screen bg-[#F9F9FA] text-[#111827] flex flex-col font-['Manrope',sans-serif] selection:bg-[#F97316] selection:text-white">
       <Navbar />
 
       <main className="flex-grow pt-[76px] sm:pt-[82px] md:pt-[88px] lg:pt-[92px] pb-16">
         {/* Top Banner Image (Flush with Header, Full Image Visible, Zero Cropping, Widescreen Container Capping) */}
-        <div className="w-full bg-[#EFF6FC] m-0 p-0">
+        <div className="w-full bg-[#F9F9FA] m-0 p-0">
           <div className="max-w-[1280px] lg:max-w-[1400px] xl:max-w-[1536px] mx-auto">
             <img
               src="/images/shop-top-banner.png"
@@ -75,20 +75,20 @@ export function Shop() {
 
         {/* Unified Subpage Hero Banner */}
         <div
-          className="relative bg-cover bg-center sm:bg-fixed border-b border-[#2A3855] text-white py-14 px-4 sm:px-6 lg:px-8 mb-10 shadow-lg text-center overflow-hidden"
+          className="relative bg-cover bg-center sm:bg-fixed border-b border-[#F97316]/30 text-white py-14 px-4 sm:px-6 lg:px-8 mb-10 shadow-lg text-center overflow-hidden"
           style={{ backgroundImage: `url('/images/hero/hero-shop.jpg')` }}
         >
           {/* Overlay Gradient to maintain exact brand theme & 100% text legibility */}
-          <div className="absolute inset-0 bg-gradient-to-r from-[#003B71]/90 via-[#172136]/85 to-[#003B71]/90 backdrop-blur-xs pointer-events-none" />
+          <div className="absolute inset-0 bg-[#111827]/90 backdrop-blur-xs pointer-events-none" />
 
           <div className="max-w-[1536px] 2xl:max-w-[1600px] mx-auto relative z-10">
-            <span className="text-xs font-extrabold uppercase tracking-widest text-[#0086D6] bg-[#0086D6]/10 border border-[#0086D6]/20 px-3.5 py-1.5 rounded-full inline-block mb-3">
+            <span className="text-xs font-extrabold uppercase tracking-widest text-[#F97316] bg-[#F97316]/10 border border-[#F97316]/20 px-3.5 py-1.5 rounded-full inline-block mb-3">
               SHOP CATALOG
             </span>
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black uppercase tracking-tight text-white mb-3">
-              BROWSE ALL <span className="text-[#0086D6]">PRODUCTS</span>
+              BROWSE ALL <span className="text-[#F97316]">PRODUCTS</span>
             </h1>
-            <p className="text-xs sm:text-sm text-slate-300 font-medium max-w-xl mx-auto">
+            <p className="text-xs sm:text-sm text-brand-200 font-medium max-w-xl mx-auto">
               Explore our complete inventory of high-performance printers, genuine ink, toner, and accessories.
             </p>
           </div>
@@ -97,16 +97,16 @@ export function Shop() {
         {/* Catalog Search & Filters Bar */}
         <div className="max-w-[1536px] 2xl:max-w-[1600px] mx-auto px-4 sm:px-6 md:px-8 xl:px-12 2xl:px-16 mb-12">
           
-          <div className="bg-white rounded-2xl p-4 sm:p-6 border border-slate-200/80 shadow-xs mb-6 flex flex-col md:flex-row gap-4 items-center justify-between">
+          <div className="bg-white rounded-2xl p-4 sm:p-6 border border-brand-200/80 shadow-xs mb-6 flex flex-col md:flex-row gap-4 items-center justify-between">
             {/* Search Input */}
             <div className="relative w-full md:w-80">
-              <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
+              <Search className="w-4 h-4 text-ink-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
               <input
                 type="text"
                 placeholder="Search products..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full bg-slate-50 border border-slate-200 rounded-xl pl-10 pr-4 py-2 text-xs text-slate-800 placeholder-slate-400 focus:outline-none focus:border-[#0086D6] font-medium"
+                className="w-full bg-brand-50 border border-brand-200 rounded-xl pl-10 pr-4 py-2 text-xs text-[#111827] placeholder-ink-400 focus:outline-none focus:border-[#F97316] font-medium"
               />
             </div>
 
@@ -118,8 +118,8 @@ export function Shop() {
                   onClick={() => setSelectedCategory(cat.id)}
                   className={`text-xs font-bold px-3.5 py-1.5 rounded-lg transition-all cursor-pointer whitespace-nowrap ${
                     selectedCategory === cat.id
-                      ? 'bg-[#0086D6] text-white shadow-sm'
-                      : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
+                      ? 'bg-[#F97316] text-white shadow-sm'
+                      : 'bg-brand-100 text-ink-600 hover:bg-brand-200'
                   }`}
                 >
                   {cat.label}
@@ -129,11 +129,11 @@ export function Shop() {
 
             {/* Sort Selector */}
             <div className="flex items-center gap-2 w-full md:w-auto justify-end">
-              <Filter className="w-4 h-4 text-slate-500" />
+              <Filter className="w-4 h-4 text-ink-500" />
               <select
                 value={sortBy}
                 onChange={(e) => setSortBy(e.target.value)}
-                className="bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-xs font-bold text-slate-700 focus:outline-none focus:border-[#0086D6]"
+                className="bg-brand-50 border border-brand-200 rounded-xl px-3 py-2 text-xs font-bold text-ink-700 focus:outline-none focus:border-[#F97316]"
               >
                 <option value="featured">Sort: Featured</option>
                 <option value="price-low">Price: Low to High</option>
@@ -143,7 +143,7 @@ export function Shop() {
           </div>
 
           {/* Product Count & Range Info */}
-          <div className="mb-6 flex items-center justify-between text-xs font-bold text-slate-500">
+          <div className="mb-6 flex items-center justify-between text-xs font-bold text-ink-500">
             <span>
               Showing {filteredProducts.length > 0 ? (currentPage - 1) * itemsPerPage + 1 : 0}–{Math.min(currentPage * itemsPerPage, filteredProducts.length)} of {filteredProducts.length} Products Found
             </span>
@@ -171,8 +171,8 @@ export function Shop() {
               />
             </>
           ) : (
-            <div className="text-center py-16 bg-white rounded-2xl border border-slate-200">
-              <p className="text-slate-500 font-bold text-sm">No products found matching your filter criteria.</p>
+            <div className="text-center py-16 bg-white rounded-2xl border border-brand-200">
+              <p className="text-ink-500 font-bold text-sm">No products found matching your filter criteria.</p>
             </div>
           )}
 

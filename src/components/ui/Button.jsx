@@ -10,14 +10,14 @@ export function Button({
   iconPosition = 'left',
   ...props
 }) {
-  const baseStyles = 'inline-flex items-center justify-center font-semibold rounded-lg transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-[#0086D6] focus:ring-offset-2 active:scale-[0.98] cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed select-none'
+  const baseStyles = 'inline-flex items-center justify-center font-semibold rounded-lg transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-[#F97316] focus:ring-offset-2 active:scale-[0.98] cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed select-none'
 
   const variants = {
-    primary: 'bg-[#0086D6] hover:bg-[#003B71] text-white shadow-md shadow-[#0086D6]/20 border border-transparent',
-    outline: 'border-2 border-[#0086D6] text-[#0086D6] hover:bg-[#0086D6] hover:text-white bg-transparent shadow-sm',
-    white: 'bg-white text-[#0086D6] hover:bg-slate-50 shadow-md border border-slate-100',
-    dark: 'bg-[#003B71] text-white hover:bg-[#172136] shadow-md border border-[#2A3855]',
-    ghost: 'text-slate-700 hover:bg-slate-100 hover:text-slate-900 bg-transparent'
+    primary: 'bg-[#F97316] hover:bg-[#111827] text-white shadow-md shadow-[#F97316]/20 border border-transparent',
+    outline: 'border-2 border-[#F97316] text-[#F97316] hover:bg-[#F97316] hover:text-white bg-transparent shadow-sm',
+    white: 'bg-white text-[#F97316] hover:bg-brand-50 shadow-md border border-brand-100',
+    dark: 'bg-[#111827] text-white hover:bg-[#F97316] shadow-md border border-[#F97316]/30',
+    ghost: 'text-ink-700 hover:bg-brand-100 hover:text-[#111827] bg-transparent'
   }
 
   const sizes = {

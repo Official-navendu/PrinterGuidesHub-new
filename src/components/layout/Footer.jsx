@@ -163,14 +163,14 @@ export function Footer() {
               </li>
               <li className="flex items-start gap-2.5">
                 <Phone className="w-4 h-4 text-[#00AEEF] shrink-0 mt-0.5" />
-                <a href="tel:+12137565298" className="hover:text-[#00AEEF] transition-colors whitespace-nowrap">
-                  +1 213-756-5298
+                <a href="tel:18332355889" className="hover:text-[#00AEEF] transition-colors whitespace-nowrap">
+                  1833-235-5889
                 </a>
               </li>
               <li className="flex items-start gap-2.5">
                 <MapPin className="w-4 h-4 text-[#00AEEF] shrink-0 mt-0.5" />
                 <span className="leading-relaxed">
-                  8787 Shenandoah Park Dr, Apt 826, Shenandoah, TX
+                  32850 Mesa Dr, Lake Elsinore, CA 92530
                 </span>
               </li>
             </ul>

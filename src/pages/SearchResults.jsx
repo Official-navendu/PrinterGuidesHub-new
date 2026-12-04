@@ -20,20 +20,20 @@ export function SearchResults() {
     : []
 
   return (
-    <div className="min-h-screen bg-[#F8FAFC] text-slate-800 flex flex-col font-['Manrope',sans-serif] selection:bg-[#0086D6] selection:text-white">
+    <div className="min-h-screen bg-[#F9F9FA] text-[#111827] flex flex-col font-['Manrope',sans-serif] selection:bg-[#F97316] selection:text-white">
       <Navbar />
 
       <main className="flex-grow pt-24 pb-16">
         {/* Unified Subpage Hero Banner */}
-        <div className="bg-gradient-to-r from-[#003B71] via-[#172136] to-[#003B71] border-b border-[#2A3855] text-white py-14 px-4 sm:px-6 lg:px-8 mb-10 shadow-lg text-center">
+        <div className="bg-[#111827] border-b border-[#F97316]/30 text-white py-14 px-4 sm:px-6 lg:px-8 mb-10 shadow-lg text-center">
           <div className="max-w-7xl mx-auto">
-            <span className="text-xs font-extrabold uppercase tracking-widest text-[#0086D6] bg-[#0086D6]/10 border border-[#0086D6]/20 px-3.5 py-1.5 rounded-full inline-block mb-3">
+            <span className="text-xs font-extrabold uppercase tracking-widest text-[#F97316] bg-[#F97316]/10 border border-[#F97316]/20 px-3.5 py-1.5 rounded-full inline-block mb-3">
               SEARCH RESULTS
             </span>
             <h1 className="text-3xl sm:text-4xl font-black uppercase tracking-tight text-white mb-2">
               RESULTS FOR "{query}"
             </h1>
-            <p className="text-xs sm:text-sm text-slate-300 font-medium max-w-xl mx-auto">
+            <p className="text-xs sm:text-sm text-brand-200 font-medium max-w-xl mx-auto">
               Found {results.length} product{results.length === 1 ? '' : 's'} matching your search term.
             </p>
           </div>
@@ -41,7 +41,7 @@ export function SearchResults() {
 
         <div className="max-w-[1536px] 2xl:max-w-[1600px] mx-auto px-4 sm:px-6 md:px-8 xl:px-12 2xl:px-16 mb-12">
           <div className="mb-6 flex items-center justify-between">
-            <Link to="/shop" className="inline-flex items-center gap-1.5 text-xs font-bold text-[#0086D6] hover:underline">
+            <Link to="/shop" className="inline-flex items-center gap-1.5 text-xs font-bold text-[#F97316] hover:underline">
               <ArrowLeft className="w-4 h-4" /> Back to Shop Catalog
             </Link>
           </div>
@@ -53,17 +53,17 @@ export function SearchResults() {
               ))}
             </div>
           ) : (
-            <div className="bg-white rounded-2xl border border-slate-200/80 p-12 text-center max-w-lg mx-auto my-8 shadow-sm">
-              <div className="w-16 h-16 rounded-full bg-blue-50 flex items-center justify-center text-[#0086D6] mx-auto mb-4">
+            <div className="bg-white rounded-2xl border border-brand-200/80 p-12 text-center max-w-lg mx-auto my-8 shadow-sm">
+              <div className="w-16 h-16 rounded-full bg-brand-50 flex items-center justify-center text-[#F97316] mx-auto mb-4">
                 <Search className="w-8 h-8" />
               </div>
-              <h3 className="text-lg font-extrabold text-[#003B71] mb-2">No Matching Products Found</h3>
-              <p className="text-xs text-slate-500 mb-6">
+              <h3 className="text-lg font-extrabold text-[#111827] mb-2">No Matching Products Found</h3>
+              <p className="text-xs text-ink-500 mb-6">
                 We couldn't find any products matching "{query}". Try checking your spelling or search for popular categories like HP, Laser, or Inkjet.
               </p>
               <Link
                 to="/shop"
-                className="inline-block bg-[#0086D6] hover:bg-[#003B71] text-white text-xs font-bold uppercase tracking-wider px-6 py-3 rounded-lg shadow-sm"
+                className="inline-block bg-[#F97316] hover:bg-[#111827] text-white text-xs font-bold uppercase tracking-wider px-6 py-3 rounded-lg shadow-sm"
               >
                 Browse All Products
               </Link>

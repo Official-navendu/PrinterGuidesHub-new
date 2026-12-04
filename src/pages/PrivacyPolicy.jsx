@@ -14,26 +14,26 @@ export function PrivacyPolicy() {
   }, [])
 
   return (
-    <div className="min-h-screen bg-[#F8FAFC] text-slate-800 flex flex-col font-['Manrope',sans-serif] selection:bg-[#0086D6] selection:text-white">
+    <div className="min-h-screen bg-[#F9F9FA] text-[#111827] flex flex-col font-['Manrope',sans-serif] selection:bg-[#F97316] selection:text-white">
       <Navbar />
 
       <main className="flex-grow pt-24 pb-16">
         {/* Subpage Hero Banner */}
         <div
-          className="relative bg-cover bg-center sm:bg-fixed border-b border-[#2A3855] text-white py-14 px-4 sm:px-6 lg:px-8 mb-12 shadow-lg text-center overflow-hidden"
+          className="relative bg-cover bg-center sm:bg-fixed border-b border-[#F97316]/30 text-white py-14 px-4 sm:px-6 lg:px-8 mb-12 shadow-lg text-center overflow-hidden"
           style={{ backgroundImage: `url('/images/hero/hero-support.jpg')` }}
         >
           {/* Overlay Gradient to maintain exact brand theme & 100% text legibility */}
-          <div className="absolute inset-0 bg-gradient-to-r from-[#003B71]/90 via-[#172136]/85 to-[#003B71]/90 backdrop-blur-xs pointer-events-none" />
+          <div className="absolute inset-0 bg-[#111827]/90 backdrop-blur-xs pointer-events-none" />
 
           <div className="max-w-4xl mx-auto relative z-10">
-            <span className="text-xs font-extrabold uppercase tracking-widest text-[#0086D6] bg-[#0086D6]/10 border border-[#0086D6]/20 px-3.5 py-1.5 rounded-full inline-block mb-3">
+            <span className="text-xs font-extrabold uppercase tracking-widest text-[#F97316] bg-[#F97316]/10 border border-[#F97316]/20 px-3.5 py-1.5 rounded-full inline-block mb-3">
               LEGAL & POLICIES
             </span>
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black uppercase tracking-tight text-white mb-3">
-              Privacy <span className="text-[#0086D6]">Policy</span>
+              Privacy <span className="text-[#F97316]">Policy</span>
             </h1>
-            <p className="text-xs sm:text-sm text-slate-300 font-extrabold tracking-wider uppercase">
+            <p className="text-xs sm:text-sm text-brand-200 font-extrabold tracking-wider uppercase">
               Last Updated: August 2026
             </p>
           </div>
@@ -41,9 +41,9 @@ export function PrivacyPolicy() {
 
         {/* Policy Content Body */}
         <div className="max-w-4xl lg:max-w-5xl xl:max-w-6xl mx-auto px-4 sm:px-6 md:px-8 xl:px-12 2xl:px-16">
-          <div className="space-y-8 text-xs sm:text-sm text-slate-700 leading-relaxed font-medium">
+          <div className="space-y-8 text-xs sm:text-sm text-ink-700 leading-relaxed font-medium">
             
-            <p className="text-sm sm:text-base text-slate-800 font-semibold leading-relaxed">
+            <p className="text-sm sm:text-base text-[#111827] font-semibold leading-relaxed">
               At PRINTER GUIDES HUB, we value your privacy and believe you should always know what information we collect, why we collect it, and how it's used. Whether you're browsing our website, placing an order, or contacting our help team, we're committed to handling your personal information responsibly and transparently.
             </p>
 
@@ -52,8 +52,8 @@ export function PrivacyPolicy() {
             </p>
 
             {/* Section 1 */}
-            <div className="space-y-3 pt-4 border-t border-slate-100">
-              <h2 className="text-lg sm:text-xl font-extrabold text-[#003B71] uppercase tracking-tight">
+            <div className="space-y-3 pt-4 border-t border-brand-100">
+              <h2 className="text-lg sm:text-xl font-extrabold text-[#111827] uppercase tracking-tight">
                 Information We Collect
               </h2>
               <p>
@@ -63,13 +63,13 @@ export function PrivacyPolicy() {
 
             {/* Section 2 */}
             <div className="space-y-3 pt-2">
-              <h3 className="text-base font-extrabold text-[#003B71] uppercase tracking-tight">
+              <h3 className="text-base font-extrabold text-[#111827] uppercase tracking-tight">
                 Information You Provide
               </h3>
               <p>
                 When you place an order, create an account, subscribe to our newsletter, or contact us, you may provide information such as:
               </p>
-              <ul className="list-disc list-inside space-y-1.5 pl-2 text-slate-600 font-medium">
+              <ul className="list-disc list-inside space-y-1.5 pl-2 text-ink-600 font-medium">
                 <li>Full name</li>
                 <li>Email address</li>
                 <li>Phone number</li>
@@ -86,13 +86,13 @@ export function PrivacyPolicy() {
 
             {/* Section 3 */}
             <div className="space-y-3 pt-2">
-              <h3 className="text-base font-extrabold text-[#003B71] uppercase tracking-tight">
+              <h3 className="text-base font-extrabold text-[#111827] uppercase tracking-tight">
                 Information Collected Automatically
               </h3>
               <p>
                 Like most websites, we automatically collect certain technical information when you visit PRINTER GUIDES HUB. This may include:
               </p>
-              <ul className="list-disc list-inside space-y-1.5 pl-2 text-slate-600 font-medium">
+              <ul className="list-disc list-inside space-y-1.5 pl-2 text-ink-600 font-medium">
                 <li>IP address</li>
                 <li>Browser type</li>
                 <li>Device information</li>
@@ -109,15 +109,15 @@ export function PrivacyPolicy() {
             </div>
 
             {/* Section 4 */}
-            <div className="space-y-3 pt-4 border-t border-slate-100">
-              <h2 className="text-lg sm:text-xl font-extrabold text-[#003B71] uppercase tracking-tight">
+            <div className="space-y-3 pt-4 border-t border-brand-100">
+              <h2 className="text-lg sm:text-xl font-extrabold text-[#111827] uppercase tracking-tight">
                 How We Use Your Information
               </h2>
               <p>
                 The information we collect allows us to provide a better shopping experience and operate our business efficiently.
               </p>
               <p>We may use your information to:</p>
-              <ul className="list-disc list-inside space-y-1.5 pl-2 text-slate-600 font-medium">
+              <ul className="list-disc list-inside space-y-1.5 pl-2 text-ink-600 font-medium">
                 <li>Process and fulfill your orders</li>
                 <li>Verify payments</li>
                 <li>Ship products</li>
@@ -135,15 +135,15 @@ export function PrivacyPolicy() {
             </div>
 
             {/* Section 5 */}
-            <div className="space-y-3 pt-4 border-t border-slate-100">
-              <h2 className="text-lg sm:text-xl font-extrabold text-[#003B71] uppercase tracking-tight">
+            <div className="space-y-3 pt-4 border-t border-brand-100">
+              <h2 className="text-lg sm:text-xl font-extrabold text-[#111827] uppercase tracking-tight">
                 Cookies & Similar Technologies
               </h2>
               <p>
                 Our website uses cookies and similar technologies to improve your browsing experience.
               </p>
               <p>Cookies help us:</p>
-              <ul className="list-disc list-inside space-y-1.5 pl-2 text-slate-600 font-medium">
+              <ul className="list-disc list-inside space-y-1.5 pl-2 text-ink-600 font-medium">
                 <li>Remember items in your shopping cart</li>
                 <li>Keep you signed in</li>
                 <li>Understand website traffic</li>
@@ -157,8 +157,8 @@ export function PrivacyPolicy() {
             </div>
 
             {/* Section 6 */}
-            <div className="space-y-3 pt-4 border-t border-slate-100">
-              <h2 className="text-lg sm:text-xl font-extrabold text-[#003B71] uppercase tracking-tight">
+            <div className="space-y-3 pt-4 border-t border-brand-100">
+              <h2 className="text-lg sm:text-xl font-extrabold text-[#111827] uppercase tracking-tight">
                 Payment Information
               </h2>
               <p>Your payment security is important to us.</p>
@@ -171,8 +171,8 @@ export function PrivacyPolicy() {
             </div>
 
             {/* Section 7 */}
-            <div className="space-y-3 pt-4 border-t border-slate-100">
-              <h2 className="text-lg sm:text-xl font-extrabold text-[#003B71] uppercase tracking-tight">
+            <div className="space-y-3 pt-4 border-t border-brand-100">
+              <h2 className="text-lg sm:text-xl font-extrabold text-[#111827] uppercase tracking-tight">
                 How We Share Your Information
               </h2>
               <p>We respect your privacy.</p>
@@ -180,7 +180,7 @@ export function PrivacyPolicy() {
               <p>
                 However, we may share information with trusted service providers when necessary to operate our business, including:
               </p>
-              <ul className="list-disc list-inside space-y-1.5 pl-2 text-slate-600 font-medium">
+              <ul className="list-disc list-inside space-y-1.5 pl-2 text-ink-600 font-medium">
                 <li>Payment processors</li>
                 <li>Shipping carriers</li>
                 <li>Order fulfillment partners</li>
@@ -197,12 +197,12 @@ export function PrivacyPolicy() {
             </div>
 
             {/* Section 8 */}
-            <div className="space-y-3 pt-4 border-t border-slate-100">
-              <h2 className="text-lg sm:text-xl font-extrabold text-[#003B71] uppercase tracking-tight">
+            <div className="space-y-3 pt-4 border-t border-brand-100">
+              <h2 className="text-lg sm:text-xl font-extrabold text-[#111827] uppercase tracking-tight">
                 Email Communications
               </h2>
               <p>If you subscribe to our mailing list, we may occasionally send:</p>
-              <ul className="list-disc list-inside space-y-1.5 pl-2 text-slate-600 font-medium">
+              <ul className="list-disc list-inside space-y-1.5 pl-2 text-ink-600 font-medium">
                 <li>Product announcements</li>
                 <li>Special offers</li>
                 <li>Promotions</li>
@@ -215,8 +215,8 @@ export function PrivacyPolicy() {
             </div>
 
             {/* Section 9 */}
-            <div className="space-y-3 pt-4 border-t border-slate-100">
-              <h2 className="text-lg sm:text-xl font-extrabold text-[#003B71] uppercase tracking-tight">
+            <div className="space-y-3 pt-4 border-t border-brand-100">
+              <h2 className="text-lg sm:text-xl font-extrabold text-[#111827] uppercase tracking-tight">
                 Data Security
               </h2>
               <p>Protecting your personal information is a priority.</p>
@@ -229,15 +229,15 @@ export function PrivacyPolicy() {
             </div>
 
             {/* Section 10 */}
-            <div className="space-y-3 pt-4 border-t border-slate-100">
-              <h2 className="text-lg sm:text-xl font-extrabold text-[#003B71] uppercase tracking-tight">
+            <div className="space-y-3 pt-4 border-t border-brand-100">
+              <h2 className="text-lg sm:text-xl font-extrabold text-[#111827] uppercase tracking-tight">
                 Your Privacy Choices
               </h2>
               <p>
                 Depending on where you live, you may have certain privacy rights regarding your personal information.
               </p>
               <p>These may include the right to:</p>
-              <ul className="list-disc list-inside space-y-1.5 pl-2 text-slate-600 font-medium">
+              <ul className="list-disc list-inside space-y-1.5 pl-2 text-ink-600 font-medium">
                 <li>Access the personal information we hold about you</li>
                 <li>Request corrections to inaccurate information</li>
                 <li>Request deletion of your personal information (subject to legal obligations)</li>
@@ -250,8 +250,8 @@ export function PrivacyPolicy() {
             </div>
 
             {/* Section 11 */}
-            <div className="space-y-3 pt-4 border-t border-slate-100">
-              <h2 className="text-lg sm:text-xl font-extrabold text-[#003B71] uppercase tracking-tight">
+            <div className="space-y-3 pt-4 border-t border-brand-100">
+              <h2 className="text-lg sm:text-xl font-extrabold text-[#111827] uppercase tracking-tight">
                 Third-Party Links
               </h2>
               <p>
@@ -263,8 +263,8 @@ export function PrivacyPolicy() {
             </div>
 
             {/* Section 12 */}
-            <div className="space-y-3 pt-4 border-t border-slate-100">
-              <h2 className="text-lg sm:text-xl font-extrabold text-[#003B71] uppercase tracking-tight">
+            <div className="space-y-3 pt-4 border-t border-brand-100">
+              <h2 className="text-lg sm:text-xl font-extrabold text-[#111827] uppercase tracking-tight">
                 Children's Privacy
               </h2>
               <p>
@@ -276,12 +276,12 @@ export function PrivacyPolicy() {
             </div>
 
             {/* Section 13 */}
-            <div className="space-y-3 pt-4 border-t border-slate-100">
-              <h2 className="text-lg sm:text-xl font-extrabold text-[#003B71] uppercase tracking-tight">
+            <div className="space-y-3 pt-4 border-t border-brand-100">
+              <h2 className="text-lg sm:text-xl font-extrabold text-[#111827] uppercase tracking-tight">
                 Keeping Your Information
               </h2>
               <p>We keep your personal information only for as long as necessary to:</p>
-              <ul className="list-disc list-inside space-y-1.5 pl-2 text-slate-600 font-medium">
+              <ul className="list-disc list-inside space-y-1.5 pl-2 text-ink-600 font-medium">
                 <li>Complete your orders</li>
                 <li>Provide customer help</li>
                 <li>Meet legal and tax obligations</li>
@@ -295,8 +295,8 @@ export function PrivacyPolicy() {
             </div>
 
             {/* Section 14 */}
-            <div className="space-y-3 pt-4 border-t border-slate-100">
-              <h2 className="text-lg sm:text-xl font-extrabold text-[#003B71] uppercase tracking-tight">
+            <div className="space-y-3 pt-4 border-t border-brand-100">
+              <h2 className="text-lg sm:text-xl font-extrabold text-[#111827] uppercase tracking-tight">
                 Changes to This Privacy Policy
               </h2>
               <p>
@@ -308,23 +308,23 @@ export function PrivacyPolicy() {
             </div>
 
             {/* Section 15: Contact Us */}
-            <div className="pt-6 border-t border-slate-200">
-              <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 sm:p-8 space-y-3">
-                <h2 className="text-lg font-black text-[#003B71] uppercase tracking-tight flex items-center gap-2">
-                  <ShieldCheck className="w-5 h-5 text-[#0086D6]" /> Contact Us
+            <div className="pt-6 border-t border-brand-200">
+              <div className="bg-brand-50 border border-brand-200 rounded-2xl p-6 sm:p-8 space-y-3">
+                <h2 className="text-lg font-black text-[#111827] uppercase tracking-tight flex items-center gap-2">
+                  <ShieldCheck className="w-5 h-5 text-[#F97316]" /> Contact Us
                 </h2>
-                <p className="text-xs text-slate-600 font-medium">
+                <p className="text-xs text-ink-600 font-medium">
                   If you have any questions about this Privacy Policy or how your personal information is handled, we're here to help.
                 </p>
                 
                 <div className="pt-2 text-xs space-y-2">
-                  <div className="font-black text-slate-900 uppercase">PRINTER GUIDES HUB</div>
-                  <div className="flex items-center gap-2 text-slate-700 font-semibold">
-                    <Mail className="w-4 h-4 text-[#0086D6]" />
-                    <span>Website: <a href="https://printerguideshub.com" target="_blank" rel="noopener noreferrer" className="text-[#0086D6] hover:underline">printerguideshub.com</a></span>
+                  <div className="font-black text-[#111827] uppercase">PRINTER GUIDES HUB</div>
+                  <div className="flex items-center gap-2 text-ink-700 font-semibold">
+                    <Mail className="w-4 h-4 text-[#F97316]" />
+                    <span>Website: <a href="https://printerguideshub.com" target="_blank" rel="noopener noreferrer" className="text-[#F97316] hover:underline">printerguideshub.com</a></span>
                   </div>
-                  <div className="flex items-center gap-2 text-slate-700 font-semibold">
-                    <Clock className="w-4 h-4 text-[#0086D6]" />
+                  <div className="flex items-center gap-2 text-ink-700 font-semibold">
+                    <Clock className="w-4 h-4 text-[#F97316]" />
                     <span>Business Hours: Monday – Friday | 9:00 AM – 6:00 PM (EST)</span>
                   </div>
                 </div>

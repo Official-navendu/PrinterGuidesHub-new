@@ -27,7 +27,7 @@ export function FeatureStrip() {
 
   return (
     <section className="relative z-20 max-w-[1536px] 2xl:max-w-[1600px] mx-auto px-4 sm:px-6 md:px-8 xl:px-12 2xl:px-16 -mt-4 mb-8">
-      <div className="bg-[#0086D6] rounded-2xl shadow-xl shadow-[#0086D6]/20 border border-[#003B71] p-5 md:p-6 text-white">
+      <div className="bg-[#F97316] rounded-2xl shadow-xl shadow-[#F97316]/20 border border-[#111827] p-5 md:p-6 text-white">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 divide-y sm:divide-y-0 sm:divide-x divide-white/20">
           {features.map((item, idx) => {
             const Icon = item.icon
@@ -45,7 +45,7 @@ export function FeatureStrip() {
                   <h4 className="font-extrabold text-white text-xs tracking-wider uppercase">
                     {item.title}
                   </h4>
-                  <p className="text-[11px] text-blue-100 font-medium mt-0.5">
+                  <p className="text-[11px] text-brand-100 font-medium mt-0.5">
                     {item.subtitle}
                   </p>
                 </div>

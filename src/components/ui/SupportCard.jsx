@@ -27,21 +27,21 @@ export function SupportCard() {
   ]
 
   return (
-    <div className="bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/90 shadow-md shadow-slate-200/50 flex flex-col justify-between h-full relative overflow-hidden group">
+    <div className="bg-white rounded-3xl p-6 sm:p-7 border border-brand-200/90 shadow-md shadow-brand-200/50 flex flex-col justify-between h-full relative overflow-hidden group">
       
       <div>
         {/* Badge */}
-        <span className="text-xs font-extrabold text-[#0086D6] uppercase tracking-widest bg-blue-50 border border-blue-100 px-3.5 py-1.5 rounded-full inline-block mb-3">
+        <span className="text-xs font-extrabold text-[#F97316] uppercase tracking-widest bg-brand-50 border border-brand-100 px-3.5 py-1.5 rounded-full inline-block mb-3">
           EXPERT PRINTING CONSULTATION
         </span>
 
         {/* Headline */}
-        <h3 className="text-lg sm:text-xl font-black text-[#003B71] uppercase tracking-tight leading-snug mb-3">
-          GET TAILORED HP <span className="text-[#0086D6]">SOLUTIONS</span>
+        <h3 className="text-lg sm:text-xl font-black text-[#111827] uppercase tracking-tight leading-snug mb-3">
+          GET TAILORED HP <span className="text-[#F97316]">SOLUTIONS</span>
         </h3>
 
         {/* Paragraph */}
-        <p className="text-xs text-slate-600 font-medium leading-relaxed mb-6">
+        <p className="text-xs text-ink-600 font-medium leading-relaxed mb-6">
           Whether configuring a fleet of enterprise LaserJet printers or selecting high-yield tank supplies, our certified HP specialists provide personal guidance, cost analysis, and network setup advice.
         </p>
 
@@ -51,14 +51,14 @@ export function SupportCard() {
             const Icon = item.icon
             return (
               <div key={item.title} className="flex items-start gap-3">
-                <div className="w-8 h-8 rounded-xl bg-blue-50 border border-blue-100 text-[#0086D6] flex items-center justify-center shrink-0 mt-0.5 shadow-xs">
+                <div className="w-8 h-8 rounded-xl bg-brand-50 border border-brand-100 text-[#F97316] flex items-center justify-center shrink-0 mt-0.5 shadow-xs">
                   <Icon className="w-4 h-4" />
                 </div>
                 <div>
-                  <h4 className="text-xs font-extrabold text-slate-900 leading-tight">
+                  <h4 className="text-xs font-extrabold text-[#111827] leading-tight">
                     {item.title}
                   </h4>
-                  <p className="text-[11px] text-slate-500 font-medium leading-tight">
+                  <p className="text-[11px] text-ink-500 font-medium leading-tight">
                     {item.desc}
                   </p>
                 </div>
@@ -68,7 +68,7 @@ export function SupportCard() {
         </div>
 
         {/* Support Printer Image Presentation */}
-        <div className="w-full p-3 bg-slate-50 rounded-2xl border border-slate-200/80 mb-6 flex items-center justify-center">
+        <div className="w-full p-3 bg-brand-50 rounded-2xl border border-brand-200/80 mb-6 flex items-center justify-center">
           <img
             src="/images/cta_printer.webp"
             alt="HP Printing Consultation"
@@ -78,15 +78,15 @@ export function SupportCard() {
       </div>
 
       {/* Primary & Secondary CTA Buttons */}
-      <div className="space-y-2.5 pt-2 border-t border-slate-100">
+      <div className="space-y-2.5 pt-2 border-t border-brand-100">
         <Link to="/contact" className="block w-full">
-          <button className="w-full bg-[#0086D6] hover:bg-[#003B71] text-white font-extrabold text-xs uppercase tracking-wider py-3 rounded-xl shadow-md shadow-[#0086D6]/20 transition-all cursor-pointer flex items-center justify-center gap-2 active:scale-[0.98]">
+          <button className="w-full bg-[#F97316] hover:bg-[#111827] text-white font-extrabold text-xs uppercase tracking-wider py-3 rounded-xl shadow-md shadow-[#F97316]/20 transition-all cursor-pointer flex items-center justify-center gap-2 active:scale-[0.98]">
             <span>Talk to an Expert</span>
             <ArrowRight className="w-4 h-4" />
           </button>
         </Link>
         <Link to="/shop" className="block w-full">
-          <button className="w-full bg-white border-2 border-[#0086D6] text-[#0086D6] hover:bg-[#0086D6] hover:text-white font-extrabold text-xs uppercase tracking-wider py-2.5 rounded-xl shadow-xs transition-colors cursor-pointer active:scale-[0.98]">
+          <button className="w-full bg-white border-2 border-[#F97316] text-[#F97316] hover:bg-[#F97316] hover:text-white font-extrabold text-xs uppercase tracking-wider py-2.5 rounded-xl shadow-xs transition-colors cursor-pointer active:scale-[0.98]">
             Explore HP Collection
           </button>
         </Link>

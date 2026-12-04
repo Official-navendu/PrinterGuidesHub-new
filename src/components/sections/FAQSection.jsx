@@ -11,8 +11,8 @@ export function FAQSection() {
         {/* Left Column FAQ List */}
         <div className="lg:col-span-8 space-y-6">
           <div>
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#003B71] tracking-tight uppercase mb-6">
-              FREQUENTLY ASKED <span className="text-[#0086D6]">QUESTIONS</span>
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#111827] tracking-tight uppercase mb-6">
+              FREQUENTLY ASKED <span className="text-[#F97316]">QUESTIONS</span>
             </h2>
           </div>
 

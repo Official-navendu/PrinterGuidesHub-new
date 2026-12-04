@@ -70,7 +70,7 @@ export function Register() {
   }
 
   return (
-    <div className="min-h-screen bg-[#F8FAFC] font-['Manrope',sans-serif] flex flex-col justify-between selection:bg-[#0086D6] selection:text-white overflow-x-hidden">
+    <div className="min-h-screen bg-[#F9F9FA] font-['Manrope',sans-serif] flex flex-col justify-between selection:bg-[#F97316] selection:text-white overflow-x-hidden">
       <Navbar />
 
       <main className="pt-28 pb-16 px-4 sm:px-6 md:px-8 xl:px-12 2xl:px-16 max-w-5xl lg:max-w-6xl xl:max-w-[1340px] mx-auto w-full flex-1 flex flex-col justify-center">
@@ -84,7 +84,7 @@ export function Register() {
           className="w-full"
         >
           {/* Border-Only Layout (No Heavy Cards / No Large Shadows) */}
-          <div className="border border-slate-200/90 rounded-[20px] bg-transparent overflow-hidden">
+          <div className="border border-brand-200/90 rounded-[20px] bg-transparent overflow-hidden">
             <div className="grid grid-cols-1 md:grid-cols-12 items-stretch min-h-[540px]">
               
               {/* Left Side: Uploaded Auth Hero Image */}
@@ -95,11 +95,11 @@ export function Register() {
                     alt="PRINTER GUIDES HUB Customer Support & Office Printing"
                     className="w-full h-full object-cover rounded-[20px]"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent rounded-[20px] p-6 flex flex-col justify-end text-white">
-                    <span className="text-xs font-black uppercase tracking-widest text-[#0086D6] mb-1">
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#111827]/70 via-transparent to-transparent rounded-[20px] p-6 flex flex-col justify-end text-white">
+                    <span className="text-xs font-black uppercase tracking-widest text-[#F97316] mb-1">
                       JOIN PRINTER GUIDES HUB
                     </span>
-                    <p className="text-xs font-semibold text-slate-200 leading-relaxed">
+                    <p className="text-xs font-semibold text-brand-100 leading-relaxed">
                       Express ordering, tracked U.S. nationwide shipping, and official HP warranty coverage.
                     </p>
                   </div>
@@ -116,13 +116,13 @@ export function Register() {
 
                 {/* Header Info */}
                 <div className="mb-6">
-                  <span className="text-[11px] font-extrabold uppercase tracking-widest text-[#0086D6] bg-blue-50 border border-blue-100 px-3.5 py-1 rounded-full inline-block mb-2.5">
+                  <span className="text-[11px] font-extrabold uppercase tracking-widest text-[#F97316] bg-brand-50 border border-brand-100 px-3.5 py-1 rounded-full inline-block mb-2.5">
                     Create Account
                   </span>
-                  <h1 className="text-2xl sm:text-3xl font-black text-[#003B71] tracking-tight">
+                  <h1 className="text-2xl sm:text-3xl font-black text-[#111827] tracking-tight">
                     Join PRINTER GUIDES HUB
                   </h1>
-                  <p className="text-xs text-slate-500 font-medium mt-1">
+                  <p className="text-xs text-ink-500 font-medium mt-1">
                     Create your account to track orders, save products, and enjoy a faster checkout experience.
                   </p>
                 </div>
@@ -148,11 +148,11 @@ export function Register() {
                   {/* First Name & Last Name (Side by Side) */}
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
-                      <label className="block text-xs font-extrabold uppercase text-slate-800 tracking-wider mb-1.5">
+                      <label className="block text-xs font-extrabold uppercase text-[#111827] tracking-wider mb-1.5">
                         First Name <span className="text-red-500">*</span>
                       </label>
                       <div className="relative">
-                        <div className="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-slate-400">
+                        <div className="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-ink-400">
                           <User className="w-4 h-4" />
                         </div>
                         <input
@@ -160,17 +160,17 @@ export function Register() {
                           value={firstName}
                           onChange={(e) => setFirstName(e.target.value)}
                           placeholder="John"
-                          className="w-full h-[52px] pl-11 pr-4 rounded-[12px] border border-slate-300 bg-white text-xs text-slate-900 placeholder-slate-400 font-medium focus:outline-none focus:border-[#0086D6] transition-colors"
+                          className="w-full h-[52px] pl-11 pr-4 rounded-[12px] border border-brand-200 bg-white text-xs text-[#111827] placeholder-ink-400 font-medium focus:outline-none focus:border-[#F97316] transition-colors"
                         />
                       </div>
                     </div>
 
                     <div>
-                      <label className="block text-xs font-extrabold uppercase text-slate-800 tracking-wider mb-1.5">
+                      <label className="block text-xs font-extrabold uppercase text-[#111827] tracking-wider mb-1.5">
                         Last Name
                       </label>
                       <div className="relative">
-                        <div className="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-slate-400">
+                        <div className="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-ink-400">
                           <User className="w-4 h-4" />
                         </div>
                         <input
@@ -178,7 +178,7 @@ export function Register() {
                           value={lastName}
                           onChange={(e) => setLastName(e.target.value)}
                           placeholder="Doe"
-                          className="w-full h-[52px] pl-11 pr-4 rounded-[12px] border border-slate-300 bg-white text-xs text-slate-900 placeholder-slate-400 font-medium focus:outline-none focus:border-[#0086D6] transition-colors"
+                          className="w-full h-[52px] pl-11 pr-4 rounded-[12px] border border-brand-200 bg-white text-xs text-[#111827] placeholder-ink-400 font-medium focus:outline-none focus:border-[#F97316] transition-colors"
                         />
                       </div>
                     </div>
@@ -186,11 +186,11 @@ export function Register() {
 
                   {/* Email Address */}
                   <div>
-                    <label className="block text-xs font-extrabold uppercase text-slate-800 tracking-wider mb-1.5">
+                    <label className="block text-xs font-extrabold uppercase text-[#111827] tracking-wider mb-1.5">
                       Email Address <span className="text-red-500">*</span>
                     </label>
                     <div className="relative">
-                      <div className="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-slate-400">
+                      <div className="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-ink-400">
                         <Mail className="w-4 h-4" />
                       </div>
                       <input
@@ -198,18 +198,18 @@ export function Register() {
                         value={email}
                         onChange={(e) => setEmail(e.target.value)}
                         placeholder="name@example.com"
-                        className="w-full h-[52px] pl-11 pr-4 rounded-[12px] border border-slate-300 bg-white text-xs text-slate-900 placeholder-slate-400 font-medium focus:outline-none focus:border-[#0086D6] transition-colors"
+                        className="w-full h-[52px] pl-11 pr-4 rounded-[12px] border border-brand-200 bg-white text-xs text-[#111827] placeholder-ink-400 font-medium focus:outline-none focus:border-[#F97316] transition-colors"
                       />
                     </div>
                   </div>
 
                   {/* Phone Number */}
                   <div>
-                    <label className="block text-xs font-extrabold uppercase text-slate-800 tracking-wider mb-1.5">
-                      Phone Number <span className="text-slate-400 font-normal">(Optional)</span>
+                    <label className="block text-xs font-extrabold uppercase text-[#111827] tracking-wider mb-1.5">
+                      Phone Number <span className="text-ink-400 font-normal">(Optional)</span>
                     </label>
                     <div className="relative">
-                      <div className="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-slate-400">
+                      <div className="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-ink-400">
                         <Phone className="w-4 h-4" />
                       </div>
                       <input
@@ -217,7 +217,7 @@ export function Register() {
                         value={phone}
                         onChange={(e) => setPhone(e.target.value)}
                         placeholder="+1 (555) 000-0000"
-                        className="w-full h-[52px] pl-11 pr-4 rounded-[12px] border border-slate-300 bg-white text-xs text-slate-900 placeholder-slate-400 font-medium focus:outline-none focus:border-[#0086D6] transition-colors"
+                        className="w-full h-[52px] pl-11 pr-4 rounded-[12px] border border-brand-200 bg-white text-xs text-[#111827] placeholder-ink-400 font-medium focus:outline-none focus:border-[#F97316] transition-colors"
                       />
                     </div>
                   </div>
@@ -225,11 +225,11 @@ export function Register() {
                   {/* Password & Confirm Password */}
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
-                      <label className="block text-xs font-extrabold uppercase text-slate-800 tracking-wider mb-1.5">
+                      <label className="block text-xs font-extrabold uppercase text-[#111827] tracking-wider mb-1.5">
                         Password <span className="text-red-500">*</span>
                       </label>
                       <div className="relative">
-                        <div className="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-slate-400">
+                        <div className="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-ink-400">
                           <Lock className="w-4 h-4" />
                         </div>
                         <input
@@ -237,17 +237,17 @@ export function Register() {
                           value={password}
                           onChange={(e) => setPassword(e.target.value)}
                           placeholder="Min 6 characters"
-                          className="w-full h-[52px] pl-11 pr-4 rounded-[12px] border border-slate-300 bg-white text-xs text-slate-900 placeholder-slate-400 font-medium focus:outline-none focus:border-[#0086D6] transition-colors"
+                          className="w-full h-[52px] pl-11 pr-4 rounded-[12px] border border-brand-200 bg-white text-xs text-[#111827] placeholder-ink-400 font-medium focus:outline-none focus:border-[#F97316] transition-colors"
                         />
                       </div>
                     </div>
 
                     <div>
-                      <label className="block text-xs font-extrabold uppercase text-slate-800 tracking-wider mb-1.5">
+                      <label className="block text-xs font-extrabold uppercase text-[#111827] tracking-wider mb-1.5">
                         Confirm Password <span className="text-red-500">*</span>
                       </label>
                       <div className="relative">
-                        <div className="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-slate-400">
+                        <div className="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-ink-400">
                           <Lock className="w-4 h-4" />
                         </div>
                         <input
@@ -255,7 +255,7 @@ export function Register() {
                           value={confirmPassword}
                           onChange={(e) => setConfirmPassword(e.target.value)}
                           placeholder="Repeat password"
-                          className="w-full h-[52px] pl-11 pr-4 rounded-[12px] border border-slate-300 bg-white text-xs text-slate-900 placeholder-slate-400 font-medium focus:outline-none focus:border-[#0086D6] transition-colors"
+                          className="w-full h-[52px] pl-11 pr-4 rounded-[12px] border border-brand-200 bg-white text-xs text-[#111827] placeholder-ink-400 font-medium focus:outline-none focus:border-[#F97316] transition-colors"
                         />
                       </div>
                     </div>
@@ -265,7 +265,7 @@ export function Register() {
                   <div className="pt-2">
                     <button
                       type="submit"
-                      className="w-full h-[52px] bg-[#0086D6] hover:bg-[#003B71] active:bg-[#006094] text-white font-extrabold text-xs uppercase tracking-wider rounded-[12px] shadow-sm transition-all duration-200 cursor-pointer flex items-center justify-center gap-2"
+                      className="w-full h-[52px] bg-[#F97316] hover:bg-[#111827] active:bg-[#111827] text-white font-extrabold text-xs uppercase tracking-wider rounded-[12px] shadow-sm transition-all duration-200 cursor-pointer flex items-center justify-center gap-2"
                     >
                       <UserPlus className="w-4 h-4" />
                       <span>Create Account</span>
@@ -274,9 +274,9 @@ export function Register() {
                 </form>
 
                 {/* Footer Link to Login */}
-                <div className="mt-6 pt-5 border-t border-slate-200/80 text-center text-xs text-slate-500 font-medium">
+                <div className="mt-6 pt-5 border-t border-brand-200/80 text-center text-xs text-ink-500 font-medium">
                   Already have an account?{' '}
-                  <Link to="/login" className="text-[#0086D6] font-extrabold hover:underline">
+                  <Link to="/login" className="text-[#F97316] font-extrabold hover:underline">
                     Sign In
                   </Link>
                 </div>

@@ -11,7 +11,7 @@ export function Stats() {
         }}
       >
         {/* Brand Color Overlay (approx 65% opacity for text readability & visible background image) */}
-        <div className="absolute inset-0 bg-gradient-to-r from-[#0086D6]/75 via-[#003B71]/80 to-[#0086D6]/75 pointer-events-none" />
+        <div className="absolute inset-0 bg-[#111827]/80 pointer-events-none" />
 
         <div className="grid grid-cols-2 md:grid-cols-4 gap-6 lg:gap-8 text-center relative z-10">
           {statsData.map((stat, index) => (
@@ -24,7 +24,7 @@ export function Stats() {
               <span className="text-3xl sm:text-4xl lg:text-5xl font-black text-white tracking-tight drop-shadow-md">
                 {stat.value}
               </span>
-              <span className="text-xs sm:text-sm font-extrabold text-blue-100 uppercase tracking-wider mt-2 drop-shadow-xs">
+              <span className="text-xs sm:text-sm font-extrabold text-brand-100 uppercase tracking-wider mt-2 drop-shadow-xs">
                 {stat.label}
               </span>
             </div>
