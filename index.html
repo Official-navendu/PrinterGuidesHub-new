@@ -2,12 +2,12 @@
 <html lang="en" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" href="/favicon.ico?v=2" sizes="any" />
-    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png?v=2" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=2" />
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=2" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2" />
-    <link rel="manifest" href="/site.webmanifest?v=2" />
+    <link rel="icon" href="/favicon.ico?v=3" sizes="any" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png?v=3" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=3" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=3" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3" />
+    <link rel="manifest" href="/site.webmanifest?v=3" />
     <meta name="theme-color" content="#0086D6" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Printer Guides Hub - Smart Printing Solutions For Every Need</title>
@@ -18,16 +18,17 @@
     <meta property="og:url" content="https://printerguideshub.com/" />
     <meta property="og:title" content="Printer Guides Hub - Smart Printing Solutions For Every Need" />
     <meta property="og:description" content="Printer Guides Hub is your trusted source for high-performance printers, ink, toner, and accessories at competitive prices." />
-    <meta property="og:image" content="https://printerguideshub.com/images/logo-main.png?v=2" />
-    <meta property="og:image:secure_url" content="https://printerguideshub.com/images/logo-main.png?v=2" />
+    <meta property="og:image" content="https://printerguideshub.com/images/logo-main.png" />
+    <meta property="og:image:secure_url" content="https://printerguideshub.com/images/logo-main.png" />
     <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="1126" />
     <meta property="og:image:height" content="836" />
     <meta property="og:image:alt" content="Printer Guides Hub logo" />
+    <meta property="og:locale" content="en_US" />
     <meta name="twitter:card" content="summary" />
     <meta name="twitter:title" content="Printer Guides Hub - Smart Printing Solutions For Every Need" />
     <meta name="twitter:description" content="Printer Guides Hub is your trusted source for high-performance printers, ink, toner, and accessories at competitive prices." />
-    <meta name="twitter:image" content="https://printerguideshub.com/images/logo-main.png?v=2" />
+    <meta name="twitter:image" content="https://printerguideshub.com/images/logo-main.png" />
     <meta name="twitter:image:alt" content="Printer Guides Hub logo" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Printer Guides Hub","url":"https://printerguideshub.com/","logo":"https://printerguideshub.com/images/logo-main.png"}</script>
 
@@ -37,6 +38,7 @@
         var p = location.pathname.replace(/\/+$/, '') || '/';
         var b = function (n) { return { href: '/images/' + n + '-1920.webp', srcset: '/images/' + n + '-768.webp 768w, /images/' + n + '-1280.webp 1280w, /images/' + n + '-1920.webp 1920w', sizes: '(min-width: 1536px) 1536px, 100vw' }; };
         var map = { '/': { href: '/images/TRY.webp' }, '/shop': b('shop-top-banner'), '/categories': b('categories'), '/solutions': b('solutions'), '/about': b('about'), '/about-us': b('about'), '/contact': b('contact'), '/contact-us': b('contact') };
+        if (['/easy-step-by-step-setup-guide', '/find-printer', '/set-up-your-printer', '/printer-setup-error'].indexOf(p) === -1) document.documentElement.classList.add('font-fallback');
         var img = map[p];
         if (!img) return;
         var l = document.createElement('link');
@@ -54,7 +56,32 @@
       gtag('js', new Date());
       gtag('config', 'G-J3RZ5NY3EQ')
     </script>
-    <script src="//code.jivosite.com/widget/X4ivdAuIrb" async></script>
+    <!-- JivoChat: loads immediately on the four setup/support routes (unchanged behaviour there). On all
+         other pages it loads on the first interaction or once the page is idle, so it no longer competes
+         with the page's own content for the main thread. -->
+    <script>
+      (function () {
+        var loaded = false;
+        function loadJivo() {
+          if (loaded) return;
+          loaded = true;
+          var s = document.createElement('script');
+          s.src = '//code.jivosite.com/widget/X4ivdAuIrb';
+          s.async = true;
+          document.head.appendChild(s);
+        }
+        var path = location.pathname.replace(/\/+$/, '') || '/';
+        var immediate = ['/easy-step-by-step-setup-guide', '/find-printer', '/set-up-your-printer', '/printer-setup-error'];
+        if (immediate.indexOf(path) !== -1) { loadJivo(); return; }
+        ['pointerdown', 'keydown', 'touchstart', 'scroll'].forEach(function (evt) {
+          window.addEventListener(evt, loadJivo, { once: true, passive: true });
+        });
+        window.addEventListener('load', function () {
+          var idle = window.requestIdleCallback || function (cb) { return setTimeout(cb, 2500); };
+          idle(loadJivo, { timeout: 4000 });
+        });
+      })();
+    </script>
     <!-- Google Fonts: Manrope -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

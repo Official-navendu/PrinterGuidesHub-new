@@ -2,6 +2,7 @@ import React from 'react'
 import { Link } from 'react-router-dom'
 import { categoriesData } from '../../data/categories'
 import { ChevronRight } from 'lucide-react'
+import { productImage } from '../../utils/image'
 
 export function Categories() {
   return (
@@ -31,7 +32,8 @@ export function Categories() {
             <div>
               <div className="w-full h-36 sm:h-40 bg-brand-50 rounded-xl p-3 flex items-center justify-center mb-4 group-hover:bg-brand-50/30 transition-colors">
                 <img
-                  src={cat.image}
+                  src={productImage(cat.image, 'thumb')}
+                  decoding="async"
                   alt={cat.title}
                   className="max-h-28 sm:max-h-32 object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-300"
                   loading="lazy"

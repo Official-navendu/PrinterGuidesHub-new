@@ -6,6 +6,7 @@ import { categoriesData } from '../data/categories'
 import { Link } from 'react-router-dom'
 import { ArrowRight, Tag, Truck, Headphones, ShieldCheck } from 'lucide-react'
 import { bannerProps, webp } from '../utils/image'
+import { productImage } from '../utils/image'
 
 export function CategoriesPage() {
   const featurePoints = [
@@ -67,7 +68,9 @@ export function CategoriesPage() {
                 <div className="p-6">
                   <div className="w-full h-48 bg-brand-50 rounded-xl p-4 flex items-center justify-center mb-6 overflow-hidden group-hover:bg-brand-50/20 transition-colors">
                     <img
-                      src={cat.image}
+                      src={productImage(cat.image, 'thumb')}
+                      loading="lazy"
+                      decoding="async"
                       alt={cat.title}
                       className="max-h-40 object-contain group-hover:scale-105 transition-transform duration-300"
                     />

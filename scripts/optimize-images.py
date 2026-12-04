@@ -32,6 +32,7 @@ GROUPS = [
     ('images/about.png', BANNER_VARIANTS, 80),
     ('images/shop-top-banner.png', BANNER_VARIANTS, 80),
     ('images/TRY.png', SINGLE, 80),
+    ('images/hp-partner-banner.png', BANNER_VARIANTS, 80),
     ('images/blog/*.jpg', {'': 1376}, 80),
     ('images/about_hero_person.jpg', SINGLE, 80),
     ('images/auth_hero.jpg', SINGLE, 80),

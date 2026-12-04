@@ -12,7 +12,7 @@ const BRANDS = [
 
 export function FindBrand() {
   useEffect(() => {
-    document.title = 'Select Your Printer Brand'
+    document.title = 'Select Your Printer Brand | PRINTER GUIDES HUB'
   }, [])
 
   return (

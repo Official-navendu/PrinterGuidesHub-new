@@ -4,6 +4,7 @@ import { productTabs, productsData } from '../../data/products'
 import { ProductCard } from '../ui/ProductCard'
 import { ChevronRight } from 'lucide-react'
 import { cn } from '../../utils/cn'
+import { bannerProps } from '../../utils/image'
 
 export function Products() {
   const [activeTab, setActiveTab] = useState('all')
@@ -68,7 +69,9 @@ export function Products() {
           title="Official HP Partner"
         >
           <img
-            src="/images/hp-partner-banner.png"
+            {...bannerProps('/images/hp-partner-banner.png')}
+            loading="lazy"
+            decoding="async"
             alt="Official HP Partner Lineup"
             className="w-full h-auto object-cover group-hover:scale-[1.01] transition-transform duration-300"
           />

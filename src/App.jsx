@@ -3,6 +3,7 @@ import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
 import { CartProvider } from './context/CartContext'
 import { ScrollToTop } from './components/common/ScrollToTop'
 import { RouteFavicon } from './components/common/RouteFavicon'
+import { RouteMeta } from './components/common/RouteMeta'
 
 // Route-level code splitting: each page is downloaded only when it is visited.
 const Home = lazy(() => import('./pages/Home').then((m) => ({ default: m.Home })))
@@ -41,6 +42,7 @@ export default function App() {
       <Router>
         <ScrollToTop />
         <RouteFavicon />
+        <RouteMeta />
         <Suspense fallback={PageFallback}>
         <Routes>
           <Route path="/" element={<Home />} />
