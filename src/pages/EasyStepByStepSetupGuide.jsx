@@ -375,7 +375,6 @@ export function EasyStepByStepSetupGuide() {
                   <button
                     type="button"
                     aria-label="Get Printer Setup Assistance"
-                    onClick={() => navigate('/find-brand')}
                     className="bg-[#0096D6] hover:bg-[#0077B5] text-white font-extrabold text-xs sm:text-sm uppercase tracking-wider px-7 py-3.5 rounded-xl shadow-lg shadow-[#0096D6]/20 inline-flex items-center justify-center gap-2.5 cursor-pointer transition-all focus:outline-none"
                   >
                     <Printer className="w-4 h-4 sm:w-5 sm:h-5 text-white" strokeWidth={2} />
@@ -385,7 +384,6 @@ export function EasyStepByStepSetupGuide() {
                   <button
                     type="button"
                     aria-label="Explore Troubleshooting"
-                    onClick={() => navigate('/find-brand')}
                     className="bg-white hover:bg-slate-50 text-slate-800 font-extrabold text-xs sm:text-sm uppercase tracking-wider px-7 py-3.5 rounded-xl border border-slate-300 shadow-xs inline-flex items-center justify-center gap-2.5 cursor-pointer transition-all focus:outline-none"
                   >
                     <Wrench className="w-4 h-4 sm:w-5 sm:h-5 text-slate-800" strokeWidth={2} />
